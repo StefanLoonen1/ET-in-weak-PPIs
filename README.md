@@ -53,11 +53,6 @@ ET in weak PPIs/
     ├── Figure2/            ← Fig. 2 notebook (force-field parameter stability)
     ├── Figure3/            ← Fig. 3 notebook (interface contacts, ET coupling)
     ├── Figure4/            ← Fig. 4 notebook (redox-state effects)
-    └── scripts/            ← Reusable analysis scripts
-        ├── shared/         ← Common Python utilities (constants, plot helpers, MDAnalysis wrappers)
-        ├── clustering/     ← TICA + FEL + DBSCAN cluster analysis
-        ├── misc_plots/     ← Marcus ET rates, cluster MMGBSA
-        └── EHpath/         ← Electron/hole pathway analysis (EHPath engine)
 ```
 
 ## Conditions simulated
