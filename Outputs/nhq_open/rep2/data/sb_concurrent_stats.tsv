@@ -1,0 +1,9 @@
+metric	value
+n_frames	100001
+frac_group_A	0.1360
+frac_group_B	0.0470
+frac_both	0.0345
+frac_A_only	0.1015
+frac_B_only	0.0125
+frac_neither	0.8515
+phi_correlation	0.3873
