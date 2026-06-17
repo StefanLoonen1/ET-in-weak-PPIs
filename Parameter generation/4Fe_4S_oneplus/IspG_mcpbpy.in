@@ -1,0 +1,12 @@
+original_pdb closed_npt_clean.pdb
+cut_off 2.3
+ion_ids 5774 5775 5776 5777
+ion_mol2files FE_2.mol2 FE_2.mol2 FE_2.mol2 FE_3.mol2
+naa_mol2files SUL.mol2 SUL.mol2 SUL.mol2 SUL.mol2
+large_opt 1
+software_version g16
+
+lgmodel_chg -3
+smmodel_chg -2
+lgmodel_spin 2
+smmodel_spin 2
