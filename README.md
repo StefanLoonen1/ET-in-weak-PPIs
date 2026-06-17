@@ -46,7 +46,7 @@ ET in weak PPIs/
 │   │   └── rep1/ rep2/ rep3/  ← .xvg time series, MMGBSA, salt bridge TSVs
 │   ├── FEO_parameter_test/ ← [4Fe–4S]2+ parameter validation .xvg data
 │   ├── FER_parameter_test/ ← [4Fe–4S]+ parameter validation .xvg data
-│   └── pathways_data.csv   ← EHPath electron pathway results
+│   └── pathways_data.csv   ← Pathways results
 │
 └── Analysis/               ← Trajectory analysis and figure generation
     ├── Figure1/            ← Fig. 1 notebook (structure benchmarking, docking filter)
