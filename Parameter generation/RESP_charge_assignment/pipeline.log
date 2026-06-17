@@ -1,0 +1,347 @@
+============================================================
+ Fe4S4 charge parameterization pipeline
+ 2026-04-09 14:44:56
+============================================================
+
+Checking required inputs...
+  OK  small_MK_oxidized.log
+  OK  small_MK_reduced.log
+  OK  CYX.mol2
+  OK  fix_fes_ac.py
+  OK  generate_mol2_files.py
+
+============================================================
+ Step 1: ESP grid and ac file preparation
+ Inputs:  small_MK_oxidized.log  small_MK_reduced.log
+============================================================
+------------------------------------------------------------
+ fes_oxidized  (formal charge = -1)
+------------------------------------------------------------
+[1/3] espgen...
+
+[2/3] antechamber (atom typing)...
+Info: The atom type is set to gaff; the options available to the -at flag are
+      gaff, gaff2, amber, bcc, abcg2, and sybyl.
+
+Warning: For atom (ID: 25, Name: Fe1) the best APS is not zero.
+         Bonds involving this atom are frozen.
+Warning: For atom (ID: 26, Name: Fe2) the best APS is not zero.
+         Bonds involving this atom are frozen.
+Warning: For atom (ID: 27, Name: Fe3) the best APS is not zero.
+         Bonds involving this atom are frozen.
+Warning: For atom (ID: 28, Name: Fe4) the best APS is not zero.
+         Bonds involving this atom are frozen.
+Warning: For atom (ID: 29, Name: S4) the best APS is not zero.
+         Bonds involving this atom are frozen.
+Warning: For atom (ID: 30, Name: S5) the best APS is not zero.
+         Bonds involving this atom are frozen.
+Warning: For atom (ID: 31, Name: S6) the best APS is not zero.
+         Bonds involving this atom are frozen.
+Warning: For atom (ID: 32, Name: S7) the best APS is not zero.
+         Bonds involving this atom are frozen.
+Warning: The assigned bond types may be wrong, please :
+(1) double check the structure (the connectivity) and/or 
+(2) adjust atom valence penalty parameters in APS.DAT, and/or 
+(3) increase PSCUTOFF in define.h and recompile bondtype.c
+    (be cautious, using a large value of PSCUTOFF (>100) will 
+    significantly increase the computation time).
+
+[3/3] fix_fes_ac.py...
+  Fe atom Fe1 (idx 25) kept as Fe
+  Fe atom Fe2 (idx 26) kept as Fe
+  Fe atom Fe3 (idx 27) kept as Fe
+  Fe atom Fe4 (idx 28) kept as Fe
+  Retyped S4 (idx 29) DU -> s
+  Retyped S5 (idx 30) DU -> s
+  Retyped S6 (idx 31) DU -> s
+  Retyped S7 (idx 32) DU -> s
+  Added bond Fe1(25) - S2(15)  d=2.266 Å
+  Added bond Fe1(25) - S5(30)  d=2.379 Å
+  Added bond Fe1(25) - S6(31)  d=2.423 Å
+  Added bond Fe1(25) - S7(32)  d=2.306 Å
+  Added bond Fe2(26) - S1(7)  d=2.268 Å
+  Added bond Fe2(26) - S4(29)  d=2.382 Å
+  Added bond Fe2(26) - S6(31)  d=2.395 Å
+  Added bond Fe2(26) - S7(32)  d=2.330 Å
+  Added bond Fe3(27) - S3(23)  d=2.279 Å
+  Added bond Fe3(27) - S4(29)  d=2.550 Å
+  Added bond Fe3(27) - S5(30)  d=2.436 Å
+  Added bond Fe3(27) - S7(32)  d=2.524 Å
+  Added bond Fe4(28) - S4(29)  d=2.261 Å
+  Added bond Fe4(28) - S5(30)  d=2.355 Å
+  Added bond Fe4(28) - S6(31)  d=2.366 Å
+
+Wrote fixed .ac to fes_oxidized_fixed.ac
+  Original bonds: 21
+  New Fe-S bonds added: 15
+  Total bonds: 36
+  Done: fes_oxidized.esp  fes_oxidized_fixed.ac
+------------------------------------------------------------
+ fes_reduced  (formal charge = -2)
+------------------------------------------------------------
+[1/3] espgen...
+
+[2/3] antechamber (atom typing)...
+Info: The atom type is set to gaff; the options available to the -at flag are
+      gaff, gaff2, amber, bcc, abcg2, and sybyl.
+
+Warning: For atom (ID: 25, Name: Fe1) the best APS is not zero.
+         Bonds involving this atom are frozen.
+Warning: For atom (ID: 26, Name: Fe2) the best APS is not zero.
+         Bonds involving this atom are frozen.
+Warning: For atom (ID: 27, Name: Fe3) the best APS is not zero.
+         Bonds involving this atom are frozen.
+Warning: For atom (ID: 28, Name: Fe4) the best APS is not zero.
+         Bonds involving this atom are frozen.
+Warning: For atom (ID: 29, Name: S4) the best APS is not zero.
+         Bonds involving this atom are frozen.
+Warning: For atom (ID: 30, Name: S5) the best APS is not zero.
+         Bonds involving this atom are frozen.
+Warning: For atom (ID: 31, Name: S6) the best APS is not zero.
+         Bonds involving this atom are frozen.
+Warning: For atom (ID: 32, Name: S7) the best APS is not zero.
+         Bonds involving this atom are frozen.
+Warning: The assigned bond types may be wrong, please :
+(1) double check the structure (the connectivity) and/or 
+(2) adjust atom valence penalty parameters in APS.DAT, and/or 
+(3) increase PSCUTOFF in define.h and recompile bondtype.c
+    (be cautious, using a large value of PSCUTOFF (>100) will 
+    significantly increase the computation time).
+
+[3/3] fix_fes_ac.py...
+  Fe atom Fe1 (idx 25) kept as Fe
+  Fe atom Fe2 (idx 26) kept as Fe
+  Fe atom Fe3 (idx 27) kept as Fe
+  Fe atom Fe4 (idx 28) kept as Fe
+  Retyped S4 (idx 29) DU -> s
+  Retyped S5 (idx 30) DU -> s
+  Retyped S6 (idx 31) DU -> s
+  Retyped S7 (idx 32) DU -> s
+  Added bond Fe1(25) - S2(15)  d=2.352 Å
+  Added bond Fe1(25) - S5(30)  d=2.558 Å
+  Added bond Fe1(25) - S6(31)  d=2.565 Å
+  Added bond Fe1(25) - S7(32)  d=2.390 Å
+  Added bond Fe2(26) - S1(7)  d=2.333 Å
+  Added bond Fe2(26) - S4(29)  d=2.383 Å
+  Added bond Fe2(26) - S6(31)  d=2.388 Å
+  Added bond Fe2(26) - S7(32)  d=2.324 Å
+  Added bond Fe3(27) - S3(23)  d=2.349 Å
+  Added bond Fe3(27) - S4(29)  d=2.549 Å
+  Added bond Fe3(27) - S5(30)  d=2.408 Å
+  Added bond Fe3(27) - S7(32)  d=2.534 Å
+  Added bond Fe4(28) - S4(29)  d=2.319 Å
+  Added bond Fe4(28) - S5(30)  d=2.298 Å
+  Added bond Fe4(28) - S6(31)  d=2.320 Å
+
+Wrote fixed .ac to fes_reduced_fixed.ac
+  Original bonds: 21
+  New Fe-S bonds added: 15
+  Total bonds: 36
+  Done: fes_reduced.esp  fes_reduced_fixed.ac
+
+Step 1 complete.
+
+============================================================
+ Step 2: RESP fitting and mol2 assembly
+ Input:   fes_*.esp  fes_*_fixed.ac  CYX.mol2
+ Outputs: FEO_core.mol2  CX1O.mol2  CX2O.mol2  CX3O.mol2
+          FER_core.mol2  CX1R.mol2  CX2R.mol2  CX3R.mol2
+============================================================
+=================================================================
+Fe4S4 RESP charge assembly pipeline
+=================================================================
+  MK charges (oxidized) : not found in log
+  MK charges (reduced)  : not found in log
+
+=================================================================
+Processing FEO  ([4Fe-4S]2+, formal charge -1)
+=================================================================
+FEO charge assembly log
+=================================================================
+  State         : FEO
+  Formal charge : -1
+
+[Step 1]  Writing RESP input file
+-----------------------------------------------------------------
+  Written : resp1_FEO.in  (ich = -1)
+
+[Step 2]  Running RESP
+-----------------------------------------------------------------
+  Command: resp -O -i resp1_FEO.in -o resp1_FEO.out -p resp1_FEO.pch -t resp1_FEO.crg -e fes_oxidized.esp -s resp1_FEO.esout
+  RESP converged OK
+
+[Step 3]  Verifying RESP charge sum
+-----------------------------------------------------------------
+  RESP sum  : -1.000001  (target -1)
+  Deviation : 1.00e-06
+
+[Step 4]  Assigning MCPB atom types
+-----------------------------------------------------------------
+  Fe atoms (25-28): M1 M2 M3 M4
+  Cys SG (7,15,23): Y1 Y5 Y7
+  Bridging S: atom29=Y6  atom30=Y2  atom31=Y3  atom32=Y4
+
+[Step 5]  Assembling mol2 files (before correction)
+-----------------------------------------------------------------
+  Residue        Charge (raw)
+  ----------------------------
+  FEO                -0.055634
+  CX1O               -0.083616
+  CX2O               -0.083299
+  CX3O               -0.231937
+
+[Step 6]  Applying charge correction
+-----------------------------------------------------------------
+  Assembled before correction : -0.454486
+  Formal target               : -1
+  Delta                       : -0.545514
+  Correction atoms            : 14  (Fe×4, bridging-S×4, CB×3, SG×3)
+  Correction per atom         : -0.038965
+  Assembled after correction  : -1.00000000
+
+[Step 7]  Verifying corrected assembled charge
+-----------------------------------------------------------------
+  PASS: assembled charge = -1 (deviation < 1e-9)
+
+[Writing mol2 files]
+-----------------------------------------------------------------
+  File                                    Charge   Atoms
+  --------------------------------------------------------
+  FEO_core.mol2                        -0.367356       8
+  CX1O.mol2                            -0.161547      10
+  CX2O.mol2                            -0.161230      10
+  CX3O.mol2                            -0.309868      10
+
+[Step 9]  Fe/S core atom charge summary (atoms 25-32)
+-----------------------------------------------------------------
+  Atom             RESP    Corrected
+  ----------------------------------
+  Fe1          0.381469     0.342504
+  Fe2          0.562824     0.523859
+  Fe3          0.343364     0.304399
+  Fe4          0.443710     0.404745
+  S4          -0.512720    -0.551685
+  S5          -0.411457    -0.450422
+  S6          -0.506702    -0.545667
+  S7          -0.356122    -0.395087
+-----------------------------------------------------------------
+
+Log written to: /mnt/c/Users/Stefan Loonen/OneDrive - Delft University of Technology/Desktop/PhD/Projects/fes-cluster-enzymes/IspG/WP0/Parameter_generation/4Fe4S_MCPB_gaussian/RESP_charge_assignment/FEO_charge_assembly.log
+
+=================================================================
+Processing FER  ([4Fe-4S]1+, formal charge -2)
+=================================================================
+FER charge assembly log
+=================================================================
+  State         : FER
+  Formal charge : -2
+
+[Step 1]  Writing RESP input file
+-----------------------------------------------------------------
+  Written : resp1_FER.in  (ich = -2)
+
+[Step 2]  Running RESP
+-----------------------------------------------------------------
+  Command: resp -O -i resp1_FER.in -o resp1_FER.out -p resp1_FER.pch -t resp1_FER.crg -e fes_reduced.esp -s resp1_FER.esout
+  RESP converged OK
+
+[Step 3]  Verifying RESP charge sum
+-----------------------------------------------------------------
+  RESP sum  : -2.000001  (target -2)
+  Deviation : 1.00e-06
+
+[Step 4]  Assigning MCPB atom types
+-----------------------------------------------------------------
+  Fe atoms (25-28): M1 M2 M3 M4
+  Cys SG (7,15,23): Y1 Y5 Y7
+  Bridging S: atom29=Y6  atom30=Y2  atom31=Y3  atom32=Y4
+
+[Step 5]  Assembling mol2 files (before correction)
+-----------------------------------------------------------------
+  Residue        Charge (raw)
+  ----------------------------
+  FER                -0.428110
+  CX1R               -0.420197
+  CX2R               -0.284776
+  CX3R               -0.366018
+
+[Step 6]  Applying charge correction
+-----------------------------------------------------------------
+  Assembled before correction : -1.499101
+  Formal target               : -2
+  Delta                       : -0.500899
+  Correction atoms            : 14  (Fe×4, bridging-S×4, CB×3, SG×3)
+  Correction per atom         : -0.035778
+  Assembled after correction  : -2.00000000
+
+[Step 7]  Verifying corrected assembled charge
+-----------------------------------------------------------------
+  PASS: assembled charge = -2 (deviation < 1e-9)
+
+[Writing mol2 files]
+-----------------------------------------------------------------
+  File                                    Charge   Atoms
+  --------------------------------------------------------
+  FER_core.mol2                        -0.714338       8
+  CX1R.mol2                            -0.491754      10
+  CX2R.mol2                            -0.356333      10
+  CX3R.mol2                            -0.437575      10
+
+[Step 9]  Fe/S core atom charge summary (atoms 25-32)
+-----------------------------------------------------------------
+  Atom             RESP    Corrected
+  ----------------------------------
+  Fe1          0.386515     0.350737
+  Fe2          0.765795     0.730016
+  Fe3          0.451741     0.415963
+  Fe4          0.319925     0.284147
+  S4          -0.675389    -0.711168
+  S5          -0.501831    -0.537610
+  S6          -0.629353    -0.665132
+  S7          -0.545513    -0.581292
+-----------------------------------------------------------------
+
+Log written to: /mnt/c/Users/Stefan Loonen/OneDrive - Delft University of Technology/Desktop/PhD/Projects/fes-cluster-enzymes/IspG/WP0/Parameter_generation/4Fe4S_MCPB_gaussian/RESP_charge_assignment/FER_charge_assembly.log
+
+=================================================================
+Pipeline complete.
+=================================================================
+
+  Output mol2 files:
+    FEO_core.mol2                   charge = -0.367354
+    CX1O.mol2                       charge = -0.161500
+    CX2O.mol2                       charge = -0.161200
+    CX3O.mol2                       charge = -0.309800
+    FER_core.mol2                   charge = -0.714339
+    CX1R.mol2                       charge = -0.491700
+    CX2R.mol2                       charge = -0.356300
+    CX3R.mol2                       charge = -0.437500
+
+  Logs: FEO_charge_assembly.log  FER_charge_assembly.log
+=================================================================
+
+Step 2 complete.
+
+============================================================
+ Pipeline complete
+ 2026-04-09 14:44:58
+============================================================
+
+ Primary output mol2 files:
+
+    FEO_core.mol2   charge = -0.3674
+    CX1O.mol2   charge = -0.1615
+    CX2O.mol2   charge = -0.1612
+    CX3O.mol2   charge = -0.3098
+    FER_core.mol2   charge = -0.7143
+    CX1R.mol2   charge = -0.4917
+    CX2R.mol2   charge = -0.3563
+    CX3R.mol2   charge = -0.4375
+
+ Logs:
+    pipeline.log
+    FEO_charge_assembly.log
+    FER_charge_assembly.log
+
+ All outputs generated successfully.
+============================================================

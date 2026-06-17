@@ -1,0 +1,12 @@
+@<TRIPOS>MOLECULE
+SUL
+    1     0     1     0     0
+SMALL
+No Charge or Current Charge
+
+
+@<TRIPOS>ATOM
+      1 S1          8.9320   -13.0880   -21.1080 S       926 SUL       -2.0000
+@<TRIPOS>BOND
+@<TRIPOS>SUBSTRUCTURE
+     1 SUL         1 TEMP              0 ****  ****    0 ROOT

@@ -1,0 +1,12 @@
+@<TRIPOS>MOLECULE
+FE
+    1     0     1     0     0
+SMALL
+User Assigned Charge
+
+
+@<TRIPOS>ATOM
+  14275 FE         12.3840  -14.0060  -19.5640 FE      922 FE      3.0000
+@<TRIPOS>BOND
+@<TRIPOS>SUBSTRUCTURE
+     1 FE          1 TEMP              0 ****  ****    0 ROOT

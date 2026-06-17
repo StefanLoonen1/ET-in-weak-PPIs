@@ -1,0 +1,40 @@
+source leaprc.protein.ff19SB
+source leaprc.gaff2
+
+# Note: the cluster cores (FEO_core.mol2, FER_core.mol2) are loaded directly
+# as mol2 files in the system-building script, not as libs.  Fe--SG bonds to
+# the coordinating cysteines must be added there with explicit bond commands.
+
+# ── Coordinating cysteines – oxidised state ─────────────────────────────────
+C1O = loadmol2 C1O.mol2
+set C1O head C1O.1.N
+set C1O tail C1O.1.C
+saveoff C1O C1O.lib
+
+C2O = loadmol2 C2O.mol2
+set C2O head C2O.1.N
+set C2O tail C2O.1.C
+saveoff C2O C2O.lib
+
+C3O = loadmol2 C3O.mol2
+set C3O head C3O.1.N
+set C3O tail C3O.1.C
+saveoff C3O C3O.lib
+
+# ── Coordinating cysteines – reduced state ──────────────────────────────────
+C1R = loadmol2 C1R.mol2
+set C1R head C1R.1.N
+set C1R tail C1R.1.C
+saveoff C1R C1R.lib
+
+C2R = loadmol2 C2R.mol2
+set C2R head C2R.1.N
+set C2R tail C2R.1.C
+saveoff C2R C2R.lib
+
+C3R = loadmol2 C3R.mol2
+set C3R head C3R.1.N
+set C3R tail C3R.1.C
+saveoff C3R C3R.lib
+
+quit

@@ -1,0 +1,71 @@
+FEO charge assembly log
+=================================================================
+  State         : FEO
+  Formal charge : -1
+
+[Step 1]  Writing RESP input file
+-----------------------------------------------------------------
+  Written : resp1_FEO.in  (ich = -1)
+
+[Step 2]  Running RESP
+-----------------------------------------------------------------
+  Command: resp -O -i resp1_FEO.in -o resp1_FEO.out -p resp1_FEO.pch -t resp1_FEO.crg -e fes_oxidized.esp -s resp1_FEO.esout
+  RESP converged OK
+
+[Step 3]  Verifying RESP charge sum
+-----------------------------------------------------------------
+  RESP sum  : -1.000001  (target -1)
+  Deviation : 1.00e-06
+
+[Step 4]  Assigning MCPB atom types
+-----------------------------------------------------------------
+  Fe atoms (25-28): M1 M2 M3 M4
+  Cys SG (7,15,23): Y1 Y5 Y7
+  Bridging S: atom29=Y6  atom30=Y2  atom31=Y3  atom32=Y4
+
+[Step 5]  Assembling mol2 files (before correction)
+-----------------------------------------------------------------
+  Residue        Charge (raw)
+  ----------------------------
+  FEO                -0.055634
+  CX1O               -0.083616
+  CX2O               -0.083299
+  CX3O               -0.231937
+
+[Step 6]  Applying charge correction
+-----------------------------------------------------------------
+  Assembled before correction : -0.454486
+  Formal target               : -1
+  Delta                       : -0.545514
+  Correction atoms            : 14  (Fe×4, bridging-S×4, CB×3, SG×3)
+  Correction per atom         : -0.038965
+  Assembled after correction  : -1.00000000
+
+[Step 7]  Verifying corrected assembled charge
+-----------------------------------------------------------------
+  PASS: assembled charge = -1 (deviation < 1e-9)
+
+[Writing mol2 files]
+-----------------------------------------------------------------
+  File                                    Charge   Atoms
+  --------------------------------------------------------
+  FEO_core.mol2                        -0.367356       8
+  CX1O.mol2                            -0.161547      10
+  CX2O.mol2                            -0.161230      10
+  CX3O.mol2                            -0.309868      10
+
+[Step 9]  Fe/S core atom charge summary (atoms 25-32)
+-----------------------------------------------------------------
+  Atom             RESP    Corrected
+  ----------------------------------
+  Fe1          0.381469     0.342504
+  Fe2          0.562824     0.523859
+  Fe3          0.343364     0.304399
+  Fe4          0.443710     0.404745
+  S4          -0.512720    -0.551685
+  S5          -0.411457    -0.450422
+  S6          -0.506702    -0.545667
+  S7          -0.356122    -0.395087
+-----------------------------------------------------------------
+
+Log written to: /mnt/c/Users/Stefan Loonen/OneDrive - Delft University of Technology/Desktop/PhD/Projects/fes-cluster-enzymes/IspG/WP0/Parameter_generation/4Fe4S_MCPB_gaussian/RESP_charge_assignment/FEO_charge_assembly.log
