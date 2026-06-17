@@ -1,0 +1,6 @@
+model,min_dist_FMN_fe4_Angstrom,closest_fe4_chain,closest_fe4_resid,closest_fe4_resname
+pred.rank_0.pdb,15.48244063099119,H,1,LIG
+pred.rank_1.pdb,14.793815710505449,H,1,LIG
+pred.rank_2.pdb,12.88785190177755,H,1,LIG
+pred.rank_3.pdb,15.144263429299235,H,1,LIG
+pred.rank_4.pdb,13.056775486083094,H,1,LIG

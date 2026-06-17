@@ -1,4 +1,4 @@
-# WP0 — IspG–FldA electron transfer complex
+# IspG–FldA electron transfer complex
 
 Computational study of the interaction between the iron–sulphur enzyme IspG and
 the flavodoxin FldA, the physiological electron donor that reduces the [4Fe–4S]
@@ -19,62 +19,65 @@ cluster during the MEP pathway of isoprenoid biosynthesis.
 ## Directory structure
 
 ```
-WP0_clean/
-├── shared/                 ← shared Python utilities (import from here)
-│   ├── constants.py        ← colour palette, condition lists, MDAnalysis selectors
-│   ├── plot_utils.py       ← savefig, set_pub_style, plot_box_by_group
-│   ├── mda_tools.py        ← MDAnalysis wrappers (distances, RMSD, contacts, SASA)
-│   ├── pdb_tools.py        ← PDB repair, PyMOL sanitisation, deterministic cache path
-│   ├── physics.py          ← Marcus ET rate, beta-decay coupling
-│   ├── file_io.py          ← TSV/Parquet save+load helpers
-│   └── amber_to_gromacs.py ← Amber → GROMACS topology conversion (single copy)
+ET in weak PPIs/
+├── Structure generation/   ← Fig. 1A–C: structure models and RMSD benchmarking
+│   ├── FldA/               ← FldA crystal structure, AlphaFold3 predictions
+│   ├── IspG/               ← IspG crystal structures, homology models, cofolding predictions
+│   └── Dimer_building/     ← IspG homodimer constructs
 │
-├── Structure_generation/   ← Fig. 1A–C: structure models and RMSD benchmarking
-├── Parameter_generation/   ← Fig. 2B–E: FeS/FMN/MEcPP force-field derivation
+├── Parameter generation/   ← Fig. 2B–E: FeS/FMN/MEcPP force-field derivation
+│   ├── FMN/                ← RESP charges for all FMN redox states
+│   ├── 4Fe_4S_oneplus/     ← [4Fe–4S]+ (reduced) parameters
+│   ├── 4Fe_4S_twoplus/     ← [4Fe–4S]2+ (oxidised) parameters
+│   ├── MEcPP/              ← Substrate cofactor parameters
+│   ├── RESP_charge_assignment/ ← RESP fitting pipeline
+│   ├── Testing_FeS_parameters/ ← Validation MD runs and analysis
+│   └── tleap_files/        ← Final .lib and .frcmod files used in production
+│
 ├── Docking/                ← Fig. 1D–F: docking, filtering, HADDOCK scoring
-├── Initialization/         ← MD system preparation (all conditions × replicates)
-├── Analysis/               ← Trajectory analysis
-│   ├── clustering/         ← TICA/PCA, FEL, cluster representatives
-│   ├── misc_plots/
-│   │   ├── marcus_equation/  ← Fig. 3J, 4: ET rate calculations
-│   │   └── cluster_mmgbsa/   ← cluster-level MMGBSA + ET rate vs distance
-│   └── EHpath/             ← Fig. 3K: electron/hole pathway analysis
-└── Outputs/                ← Final figures and tables
-    ├── contact_pipeline/   ← Fig. 3A–H, 4A–G: interface contact measurements
-    ├── visualization/      ← PyMOL scenes and FMN state renderings
-    ├── verify_MIC/         ← PBC artefact screening (quality control)
-    └── archive/            ← Deprecated v1 interaction-typing scripts (kept for reproducibility)
+│
+├── Initialization/         ← MD system preparation (conditions × replicates)
+│   ├── <condition>/        ← e.g. nhq_open/, nhq_closed/, nsq_open/
+│   │   └── rep1/ rep2/ rep3/  ← GROMACS run directories
+│   └── preprocessing/      ← Input PDB preparation and protonation
+│
+├── Outputs/                ← Per-condition analysis data
+│   ├── <condition>/        ← e.g. nhq_open/, nhq_closed/, nsq_open/
+│   │   └── rep1/ rep2/ rep3/  ← .xvg time series, MMGBSA, salt bridge TSVs
+│   ├── FEO_parameter_test/ ← [4Fe–4S]2+ parameter validation .xvg data
+│   ├── FER_parameter_test/ ← [4Fe–4S]+ parameter validation .xvg data
+│   └── pathways_data.csv   ← EHPath electron pathway results
+│
+└── Analysis/               ← Trajectory analysis and figure generation
+    ├── Figure1/            ← Fig. 1 notebook (structure benchmarking, docking filter)
+    ├── Figure2/            ← Fig. 2 notebook (force-field parameter stability)
+    ├── Figure3/            ← Fig. 3 notebook (interface contacts, ET coupling)
+    ├── Figure4/            ← Fig. 4 notebook (redox-state effects)
+    └── scripts/            ← Reusable analysis scripts
+        ├── shared/         ← Common Python utilities (constants, plot helpers, MDAnalysis wrappers)
+        ├── clustering/     ← TICA + FEL + DBSCAN cluster analysis
+        ├── misc_plots/     ← Marcus ET rates, cluster MMGBSA
+        └── EHpath/         ← Electron/hole pathway analysis (EHPath engine)
 ```
 
 ## Conditions simulated
 
+Three conditions are included in this repository (nhq_closed, nhq_open, nsq_open),
+representing the FMN hydroquinone and semiquinone states in open and closed IspG.
+
 | Label      | FMN state    | [4Fe–4S] state | IspG conf. |
 |------------|-------------|-----------------|------------|
-| ox_open    | Oxidised    | +2              | Open       |
-| ox_closed  | Oxidised    | +2              | Closed     |
 | nsq_open   | Semiquinone | +1              | Open       |
-| nsq_closed | Semiquinone | +1              | Closed     |
 | nhq_open   | Hydroquinone| +1              | Open       |
 | nhq_closed | Hydroquinone| +1              | Closed     |
-| asq_open   | Semiquinone | +2              | Open       |
-| asq_closed | Semiquinone | +2              | Closed     |
-| ahq_open   | Hydroquinone| +2              | Open       |
-| ahq_closed | Hydroquinone| +2              | Closed     |
 
-Three independent replicates (rep1, rep2, rep3) for each condition.
-Outlier replicates excluded from cross-condition analyses:
-asq_closed/rep3, nhq_closed/rep1, ox_closed/rep3
-(see `shared/constants.py → OUTLIER_REPLICATES`).
+Three independent replicates (rep1, rep2, rep3) per condition.
 
 ## Reproducing figures
 
-Each subdirectory contains a README with the exact command to re-run its scripts.
-Scripts import shared utilities via `from shared.xxx import yyy`; make sure
-the repo root (`WP0_clean/`) is on `PYTHONPATH`:
-
-```bash
-export PYTHONPATH=/path/to/WP0_clean:$PYTHONPATH
-```
+Each subdirectory contains a README with usage instructions. The Jupyter notebooks
+in `Analysis/Figure*/` reproduce the paper figures and import shared utilities from
+`Analysis/scripts/shared/`.
 
 ## Dependencies
 
