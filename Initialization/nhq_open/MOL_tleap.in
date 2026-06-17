@@ -1,0 +1,50 @@
+source leaprc.protein.ff19SB
+source leaprc.gaff2
+source leaprc.water.opc
+
+addAtomTypes {
+        { "M1"  "Fe" "sp3" }
+        { "M2"  "Fe" "sp3" }
+        { "M3"  "Fe" "sp3" }
+        { "M4"  "Fe" "sp3" }
+        { "Y1"  "S" "sp3" }
+        { "Y2"  "S" "sp3" }
+        { "Y3"  "S" "sp3" }
+        { "Y4"  "S" "sp3" }
+        { "Y5"  "S" "sp3" }
+        { "Y6"  "S" "sp3" }
+        { "Y7"  "S" "sp3" }
+        { "Y8"  "O" "sp3" }
+        { "Y9"  "O" "sp3" }}
+
+loadOff C1O.lib
+loadOff C2O.lib
+loadOff C3O.lib
+
+FEO = loadmol2 FEO_core.mol2
+FMN = loadmol2 FMN_nhq_geometry_resp_atomnames.mol2
+
+loadamberparams frcmod.ionslm_126_opc
+loadamberparams FeS_twoplus.frcmod
+loadamberparams FMN_nhq.frcmod
+
+mol = loadpdb open_input.pdb
+
+bond mol.921.FE2 mol.270.SG
+bond mol.921.FE1 mol.273.SG
+bond mol.921.FE3 mol.305.SG
+
+bond mol.922.FE2 mol.818.SG
+bond mol.922.FE1 mol.821.SG
+bond mol.922.FE3 mol.853.SG
+
+
+savepdb mol nhq_open_dry.pdb
+saveamberparm mol nhq_open_dry.prmtop nhq_open_dry.inpcrd
+solvatebox mol OPCBOX 10.0
+addions mol Na+ 0
+addions mol Cl- 0
+savepdb mol nhq_open_solv.pdb
+saveamberparm mol nhq_open_solv.prmtop nhq_open_solv.inpcrd
+quit
+ 
