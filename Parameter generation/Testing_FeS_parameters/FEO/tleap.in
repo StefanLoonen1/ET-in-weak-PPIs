@@ -1,0 +1,50 @@
+source leaprc.protein.ff19SB
+source leaprc.gaff2
+source leaprc.water.opc
+
+addAtomTypes {
+        { "M1"  "Fe" "sp3" }
+        { "M2"  "Fe" "sp3" }
+        { "M3"  "Fe" "sp3" }
+        { "M4"  "Fe" "sp3" }
+        { "Y1"  "S" "sp3" }
+        { "Y2"  "S" "sp3" }
+        { "Y3"  "S" "sp3" }
+        { "Y4"  "S" "sp3" }
+        { "Y5"  "S" "sp3" }
+        { "Y6"  "S" "sp3" }
+        { "Y7"  "S" "sp3" }
+        { "Y8"  "O" "sp3" }
+        { "Y9"  "O" "sp3" }}
+
+
+loadoff C1O.lib
+loadoff C2O.lib
+loadoff C3O.lib
+
+SUB = loadmol2 MEcPP.mol2
+FEO = loadmol2 FEO_core.mol2
+
+loadamberparams frcmod.ionslm_126_opc
+loadamberparams FeS_twoplus.frcmod
+
+mol = loadpdb closed_npt_clean.pdb
+
+bond mol.373.FE2 mol.270.SG
+bond mol.373.FE1 mol.273.SG
+bond mol.373.FE3 mol.305.SG
+
+bond mol.746.FE2 mol.643.SG
+bond mol.746.FE1 mol.646.SG
+bond mol.746.FE3 mol.678.SG
+
+
+savepdb mol FEO_dry.pdb
+saveamberparm mol FEO_dry.prmtop FEO_dry.inpcrd
+solvatebox mol OPCBOX 10.0
+addions mol Na+ 0
+addions mol Cl- 0
+savepdb mol FEO_solv.pdb
+saveamberparm mol FEO_solv.prmtop FEO_solv.inpcrd
+quit
+ 
