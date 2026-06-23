@@ -21,8 +21,8 @@ cluster during the MEP pathway of isoprenoid biosynthesis.
 ```
 ET in weak PPIs/
 ├── Structure generation/   ← Fig. 1A–C: structure models and RMSD benchmarking
-│   ├── FldA/               ← FldA crystal structure, AlphaFold3 predictions
-│   ├── IspG/               ← IspG crystal structures, homology models, cofolding predictions
+│   ├── FldA/               ← FldA crystal structure, MODELLER C-terminal tail building
+│   ├── IspG/               ← IspG crystal structures, homology models, folding predictions
 │   └── Dimer_building/     ← IspG homodimer constructs
 │
 ├── Parameter generation/   ← Fig. 2B–E: FeS/FMN/MEcPP force-field derivation
@@ -63,25 +63,21 @@ representing the FMN hydroquinone and semiquinone states in open and closed IspG
 | Label      | FMN state    | [4Fe–4S] state | IspG conf. |
 |------------|-------------|-----------------|------------|
 | nsq_open   | Semiquinone | +1              | Open       |
-| nhq_open   | Hydroquinone| +1              | Open       |
-| nhq_closed | Hydroquinone| +1              | Closed     |
+| nhq_open   | Hydroquinone| +2              | Open       |
+| nhq_closed | Hydroquinone| +2              | Closed     |
 
-Three independent replicates (rep1, rep2, rep3) per condition.
+Three independent replicates (rep1, rep2, rep3) per condition, ran for 1 microsecond.
 
 ## Reproducing figures
 
 Each subdirectory contains a README with usage instructions. The Jupyter notebooks
-in `Analysis/Figure*/` reproduce the paper figures and import shared utilities from
-`Analysis/scripts/shared/`.
+in `Analysis/Figure*/` reproduce the paper figures.
 
 ## Dependencies
 
 | Package       | Purpose                                      |
 |---------------|----------------------------------------------|
 | MDAnalysis    | Trajectory reading, distance/contact analysis|
-| deeptime      | TICA (time-lagged ICA) dimensionality reduction|
-| mdtraj        | Trajectory streaming for TICA clustering     |
-| scikit-learn  | DBSCAN clustering                            |
 | parmed        | Amber → GROMACS topology conversion         |
 | pyarrow       | Partitioned Parquet cache (large .xvg data)  |
 | matplotlib    | All plotting                                 |
