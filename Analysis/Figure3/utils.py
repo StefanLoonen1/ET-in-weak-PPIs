@@ -7,6 +7,73 @@ Import in the notebook with:
 """
 from __future__ import annotations
 
+# ── Self-contained constants (no external project import needed) ──────────────
+
+OKABE_ITO: dict = {
+    "black":          "#000000",
+    "orange":         "#E69F00",
+    "sky":            "#56B4E9",
+    "bluish_green":   "#009E73",
+    "yellow":         "#F0E442",
+    "blue":           "#0072B2",
+    "vermillion":     "#D55E00",
+    "reddish_purple": "#CC79A7",
+}
+
+REPLICATES: list = ["rep1", "rep2", "rep3"]
+
+
+def set_pub_style(
+    font_size: float = 8.0,
+    line_width: float = 0.8,
+    tick_size: float = 3.5,
+) -> None:
+    """Apply a minimal, publication-ready matplotlib rcParams style."""
+    import matplotlib as _mpl
+    _mpl.rcParams.update({
+        "font.family":        "sans-serif",
+        "font.sans-serif":    ["Helvetica", "Arial", "DejaVu Sans"],
+        "font.size":          font_size,
+        "axes.labelsize":     font_size,
+        "axes.titlesize":     font_size,
+        "xtick.labelsize":    font_size - 1,
+        "ytick.labelsize":    font_size - 1,
+        "legend.fontsize":    font_size - 1,
+        "axes.linewidth":     line_width,
+        "lines.linewidth":    line_width,
+        "xtick.major.width":  line_width,
+        "ytick.major.width":  line_width,
+        "xtick.major.size":   tick_size,
+        "ytick.major.size":   tick_size,
+        "xtick.direction":    "out",
+        "ytick.direction":    "out",
+        "axes.spines.top":    False,
+        "axes.spines.right":  False,
+        "figure.dpi":         300,
+        "savefig.dpi":        300,
+        "savefig.bbox":       "tight",
+        "pdf.fonttype":       42,
+        "ps.fonttype":        42,
+    })
+
+
+def locate_outputs_root(search_name: str = "fes-cluster-enzymes") -> Path:
+    """Walk up the directory tree from this file to find the simulation Outputs dir.
+
+    Searches for <ancestor>/Projects/<search_name>/IspG/WP0_clean/Outputs/.
+    Raises FileNotFoundError with a helpful message if not found.
+    """
+    for p in Path(__file__).parents:
+        candidate = p / "Projects" / search_name / "IspG" / "WP0_clean" / "Outputs"
+        if candidate.exists():
+            return candidate
+    raise FileNotFoundError(
+        f"Cannot locate Outputs directory via auto-search.\n"
+        f"Expected: <PhD root>/Projects/{search_name}/IspG/WP0_clean/Outputs/\n"
+        f"Set OUTPUTS_ROOT manually in the notebook constants cell."
+    )
+
+
 import math
 import re
 import sys
@@ -21,11 +88,7 @@ from matplotlib.offsetbox import DrawingArea, AnnotationBbox
 from matplotlib.ticker import LogFormatterMathtext, LogLocator, NullFormatter
 
 # Make the project root importable (3 levels up from Figure3/)
-_PROJECT_ROOT = Path(__file__).parents[3]
-if str(_PROJECT_ROOT) not in sys.path:
-    sys.path.insert(0, str(_PROJECT_ROOT))
 
-from IspG.WP0_clean.Analysis.scripts.shared.constants import OKABE_ITO  # noqa: E402
 
 # ── Residue numbering constants ───────────────────────────────────────────────
 ISP_A_START, ISP_A_END = 1, 372
@@ -279,9 +342,9 @@ def scan_mmgbsa(root: Path, cond_states: Sequence[str],
 
 # ── MMGBSA per-residue decomposition ─────────────────────────────────────────
 
-_CHAIN_ORDER   = ("A", "C", "B")
-_CHAIN_LENGTHS = {"A": 372, "C": 372, "B": 176}
-_CHAIN_GAP     = 20
+CHAIN_ORDER   = ("A", "C", "B")
+CHAIN_LENGTHS = {"A": 372, "C": 372, "B": 176}
+CHAIN_GAP     = 20
 _RESIDUE_RE    = re.compile(
     r"(?:[A-Z]:)?(?P<chain>[A-Z]):(?P<name>[A-Z0-9]{3}):(?P<num>-?\d+)"
 )
@@ -324,7 +387,7 @@ def _read_decomp_dat(dat_file: Path) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def _scan_decomp(root: Path, cond_state: str) -> pd.DataFrame:
+def scan_decomp(root: Path, cond_state: str) -> pd.DataFrame:
     dat_files = list(root.glob(f"{cond_state}/**/*DECOMP*.dat"))
     if not dat_files:
         dat_files = list(root.glob(f"{cond_state.lower()}/**/*decomp*.dat"))
@@ -335,37 +398,37 @@ def _scan_decomp(root: Path, cond_state: str) -> pd.DataFrame:
     return pd.concat(frames, ignore_index=True) if frames else pd.DataFrame()
 
 
-def _chain_offsets() -> Dict[str, int]:
+def chain_offsets() -> Dict[str, int]:
     off: int = 0
     offsets: Dict[str, int] = {}
-    for ch in _CHAIN_ORDER:
+    for ch in CHAIN_ORDER:
         offsets[ch] = off
-        off += _CHAIN_LENGTHS[ch] + _CHAIN_GAP
+        off += CHAIN_LENGTHS[ch] + CHAIN_GAP
     return offsets
 
 
-def _axis_boundaries() -> List[float]:
+def axis_boundaries() -> List[float]:
     boundaries: List[float] = []
     off = 0.0
-    for i, ch in enumerate(_CHAIN_ORDER):
-        off += _CHAIN_LENGTHS[ch] + _CHAIN_GAP
-        if i < len(_CHAIN_ORDER) - 1:
+    for i, ch in enumerate(CHAIN_ORDER):
+        off += CHAIN_LENGTHS[ch] + CHAIN_GAP
+        if i < len(CHAIN_ORDER) - 1:
             boundaries.append(off + 1.0)  # "0" position of the next chain
     return boundaries
 
 
-def _apply_protein_axis(ax: plt.Axes, vline_ymin: float = 0.0) -> None:
+def apply_protein_axis(ax: plt.Axes, vline_ymin: float = 0.0) -> None:
     off, ticks, labels = 0.0, [], []
-    for ch in _CHAIN_ORDER:
+    for ch in CHAIN_ORDER:
         tick2 = 259 if ch in ("A", "C") else 176
         specs = [(off + 1, "0"), (off + tick2, str(tick2))]
         ticks.extend(p for p, _ in specs)
         labels.extend(l for _, l in specs)
-        off += _CHAIN_LENGTHS[ch] + _CHAIN_GAP
+        off += CHAIN_LENGTHS[ch] + CHAIN_GAP
     ax.set_xticks(ticks)
     ax.set_xticklabels(labels)
     ax.tick_params(axis="x", pad=6)
-    boundaries = _axis_boundaries()
+    boundaries = axis_boundaries()
     for i, b in enumerate(boundaries):
         is_ispg_flda = (i == len(boundaries) - 1)  # last boundary separates IspG-C from FldA-B
         ax.axvline(b,
@@ -379,11 +442,11 @@ def _apply_protein_axis(ax: plt.Axes, vline_ymin: float = 0.0) -> None:
 
 # ── Salt bridge residue helpers ───────────────────────────────────────────────
 
-def _in_ispg(resid: int) -> bool:
+def in_ispg(resid: int) -> bool:
     return (ISP_A_START <= resid <= ISP_A_END) or (ISP_B_START <= resid <= ISP_B_END)
 
 
-def _in_flda(resid: int) -> bool:
+def in_flda(resid: int) -> bool:
     return FLD_START <= resid <= FLD_END
 
 
@@ -409,7 +472,7 @@ _RM_CX           = _RM_BOX / 2.0
 _RM_CY           = _RM_BOX / 2.0
 
 
-def _rm_map_ispg(resid: int) -> float:
+def rm_map_ispg(resid: int) -> float:
     if ISP_A_START <= resid <= ISP_A_END:
         return float(resid)
     if ISP_B_START <= resid <= ISP_B_END:
@@ -417,11 +480,11 @@ def _rm_map_ispg(resid: int) -> float:
     return float(resid)
 
 
-def _rm_map_flda(resid: int) -> float:
+def rm_map_flda(resid: int) -> float:
     return float(resid - FLD_START + 1)
 
 
-def _rm_add_marker(ax: plt.Axes, xp: float, yp: float, *,
+def rm_add_marker(ax: plt.Axes, xp: float, yp: float, *,
                    closed: bool, color: str,
                    alpha: float = 0.95, zorder: int = 3) -> None:
     """
@@ -513,8 +576,8 @@ def build_table_rows(sb_df: pd.DataFrame, occ_a: pd.Series, occ_b: pd.Series,
     ri = sb_df["res_i"].values
     rj = sb_df["res_j"].values
     mask = (
-        (np.vectorize(_in_ispg)(ri) & np.vectorize(_in_flda)(rj)) |
-        (np.vectorize(_in_flda)(ri) & np.vectorize(_in_ispg)(rj))
+        (np.vectorize(in_ispg)(ri) & np.vectorize(in_flda)(rj)) |
+        (np.vectorize(in_flda)(ri) & np.vectorize(in_ispg)(rj))
     )
     df_f = sb_df[mask].reset_index(drop=True)
     oa   = occ_a[mask].values
@@ -528,7 +591,7 @@ def build_table_rows(sb_df: pd.DataFrame, occ_a: pd.Series, occ_b: pd.Series,
     rows: List[dict] = []
     for idx in range(len(df_f)):
         ri_, rj_ = int(df_f.iloc[idx]["res_i"]), int(df_f.iloc[idx]["res_j"])
-        ispg_r, flda_r = (ri_, rj_) if _in_ispg(ri_) else (rj_, ri_)
+        ispg_r, flda_r = (ri_, rj_) if in_ispg(ri_) else (rj_, ri_)
         chain, ipos = _ispg_chain_pos(ispg_r)
         fpos = _flda_local_pos(flda_r)
         rows.append({
@@ -773,6 +836,44 @@ def configure_log_y_ticks(ax: plt.Axes) -> None:
 
 # ── Contact loading ───────────────────────────────────────────────────────────
 
+def build_contacts_csv(
+    contacts_rep_root: Dict[str, Path],
+    conditions: Sequence[str],
+    reps: Sequence[str],
+    contacts_csv: Path,
+) -> None:
+    """Build the wide-format saltbridge contacts CSV from per-replicate edge lists.
+
+    Reads edge_list_by_type.tsv for each (condition, replicate), pivots to wide
+    format with columns res_i, res_j, <cond>_<rep>_occ, and writes *contacts_csv*.
+    Skips if the file already exists.
+    """
+    if contacts_csv.exists():
+        print(f"Using existing contacts CSV: {contacts_csv}")
+        return
+    frames: Dict[str, pd.DataFrame] = {}
+    for cs in conditions:
+        for rep in reps:
+            tsv = contacts_rep_root[cs] / rep / "edge_list_by_type.tsv"
+            if not tsv.exists():
+                print(f"  Missing: {tsv}")
+                continue
+            raw = pd.read_csv(tsv, sep="\t")
+            sb = raw[raw["interaction_type"] == "saltbridge"][
+                ["residA", "residB", "occupancy"]
+            ].copy()
+            sb = sb.rename(columns={"residA": "res_i", "residB": "res_j",
+                                    "occupancy": f"{cs}_{rep}_occ"})
+            frames[f"{cs}_{rep}"] = sb.set_index(["res_i", "res_j"])
+    if frames:
+        wide = pd.concat(frames.values(), axis=1).reset_index().fillna(0.0)
+        contacts_csv.parent.mkdir(parents=True, exist_ok=True)
+        wide.to_csv(contacts_csv, index=False)
+        print(f"Saved {len(wide)} salt bridge pairs → {contacts_csv}")
+    else:
+        print("No edge list data found — check contacts_rep_root.")
+
+
 def load_contacts(csv_path: Path) -> pd.DataFrame:
     """Load a salt bridge contacts CSV (wide format with per-rep occupancy cols)."""
     return pd.read_csv(csv_path)
@@ -807,7 +908,7 @@ def base_axes(xlabel: str, ylabel: str,
 
 # ── MMGBSA jitter offsets ─────────────────────────────────────────────────────
 
-def _jitter_offsets(n: int, jitter: float = 0.07) -> np.ndarray:
+def jitter_offsets(n: int, jitter: float = 0.07) -> np.ndarray:
     """
     Return n horizontal jitter offsets for MMGBSA scatter plots.
     Scaled by *jitter* (default 0.07 matches the Figure 3 notebook setting).
@@ -822,7 +923,7 @@ def _jitter_offsets(n: int, jitter: float = 0.07) -> np.ndarray:
 from io import StringIO as _SIO  # noqa: E402  (kept with its usage group)
 
 
-def _f3_read_xvg(path: Path) -> pd.DataFrame:
+def f3_read_xvg(path: Path) -> pd.DataFrame:
     """
     Read a GROMACS .xvg file for RMSF plots, skipping blank / comment lines.
     Returns a DataFrame with columns x, y.
@@ -838,7 +939,7 @@ def _f3_read_xvg(path: Path) -> pd.DataFrame:
                        header=None, names=['x', 'y'])
 
 
-def _f3_xvg_target(stem: str, cs: str, rep: str) -> str:
+def f3_xvg_target(stem: str, cs: str, rep: str) -> str:
     """
     Derive a short target label from an XVG file stem by stripping known tokens
     (RMSF/rmsf, condition name, state, replicate).
@@ -849,7 +950,7 @@ def _f3_xvg_target(stem: str, cs: str, rep: str) -> str:
     return '_'.join(parts) if parts else 'all'
 
 
-def _f3_stitch_rmsf(df: pd.DataFrame) -> pd.DataFrame:
+def f3_stitch_rmsf(df: pd.DataFrame) -> pd.DataFrame:
     """
     Stitch a raw per-chain RMSF DataFrame into a continuous A→C→B plot layout.
     Segments are detected by x-resets; the file order is assumed to be A, B, C.
@@ -887,7 +988,7 @@ def _f3_stitch_rmsf(df: pd.DataFrame) -> pd.DataFrame:
     return pd.concat(parts, ignore_index=True) if parts else df.iloc[0:0]
 
 
-def _f3_rmsf_ax() -> Tuple[plt.Figure, plt.Axes]:
+def f3_rmsf_ax() -> Tuple[plt.Figure, plt.Axes]:
     """
     Create a standard RMSF figure/axes with A→C→B chain tick labels and
     dotted chain-boundary vertical lines.
@@ -914,7 +1015,7 @@ def _f3_rmsf_ax() -> Tuple[plt.Figure, plt.Axes]:
     return fig, ax
 
 
-def _f3_plot_rmsf_chains(ax: plt.Axes, stitched: pd.DataFrame,
+def f3_plot_rmsf_chains(ax: plt.Axes, stitched: pd.DataFrame,
                          color: str, alpha: float = 0.85,
                          lw: float = 1.0, label: Optional[str] = None) -> None:
     """

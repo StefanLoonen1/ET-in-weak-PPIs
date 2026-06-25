@@ -7,6 +7,73 @@ Import in the notebook with:
 """
 from __future__ import annotations
 
+# ── Self-contained constants (no external project import needed) ──────────────
+
+OKABE_ITO: dict = {
+    "black":          "#000000",
+    "orange":         "#E69F00",
+    "sky":            "#56B4E9",
+    "bluish_green":   "#009E73",
+    "yellow":         "#F0E442",
+    "blue":           "#0072B2",
+    "vermillion":     "#D55E00",
+    "reddish_purple": "#CC79A7",
+}
+
+REPLICATES: list = ["rep1", "rep2", "rep3"]
+
+
+def set_pub_style(
+    font_size: float = 8.0,
+    line_width: float = 0.8,
+    tick_size: float = 3.5,
+) -> None:
+    """Apply a minimal, publication-ready matplotlib rcParams style."""
+    import matplotlib as _mpl
+    _mpl.rcParams.update({
+        "font.family":        "sans-serif",
+        "font.sans-serif":    ["Helvetica", "Arial", "DejaVu Sans"],
+        "font.size":          font_size,
+        "axes.labelsize":     font_size,
+        "axes.titlesize":     font_size,
+        "xtick.labelsize":    font_size - 1,
+        "ytick.labelsize":    font_size - 1,
+        "legend.fontsize":    font_size - 1,
+        "axes.linewidth":     line_width,
+        "lines.linewidth":    line_width,
+        "xtick.major.width":  line_width,
+        "ytick.major.width":  line_width,
+        "xtick.major.size":   tick_size,
+        "ytick.major.size":   tick_size,
+        "xtick.direction":    "out",
+        "ytick.direction":    "out",
+        "axes.spines.top":    False,
+        "axes.spines.right":  False,
+        "figure.dpi":         300,
+        "savefig.dpi":        300,
+        "savefig.bbox":       "tight",
+        "pdf.fonttype":       42,
+        "ps.fonttype":        42,
+    })
+
+
+def locate_outputs_root(search_name: str = "fes-cluster-enzymes") -> Path:
+    """Walk up the directory tree from this file to find the simulation Outputs dir.
+
+    Searches for <ancestor>/Projects/<search_name>/IspG/WP0_clean/Outputs/.
+    Raises FileNotFoundError with a helpful message if not found.
+    """
+    for p in Path(__file__).parents:
+        candidate = p / "Projects" / search_name / "IspG" / "WP0_clean" / "Outputs"
+        if candidate.exists():
+            return candidate
+    raise FileNotFoundError(
+        f"Cannot locate Outputs directory via auto-search.\n"
+        f"Expected: <PhD root>/Projects/{search_name}/IspG/WP0_clean/Outputs/\n"
+        f"Set OUTPUTS_ROOT manually in the notebook constants cell."
+    )
+
+
 import math
 import re
 import sys
@@ -17,11 +84,7 @@ import numpy as np
 import pandas as pd
 
 # Make the project root importable (3 levels up from Figure3/)
-_PROJECT_ROOT = Path(__file__).parents[3]
-if str(_PROJECT_ROOT) not in sys.path:
-    sys.path.insert(0, str(_PROJECT_ROOT))
 
-from IspG.WP0_clean.Analysis.scripts.shared.constants import OKABE_ITO  # noqa: E402
 
 # ── Residue numbering constants ───────────────────────────────────────────────
 ISP_A_START, ISP_A_END = 1, 372
@@ -243,9 +306,9 @@ def scan_mmgbsa(root: Path, cond_states: Sequence[str],
 
 # ── MMGBSA per-residue decomposition ─────────────────────────────────────────
 
-_CHAIN_ORDER   = ("A", "C", "B")
-_CHAIN_LENGTHS = {"A": 372, "C": 372, "B": 176}
-_CHAIN_GAP     = 30
+CHAIN_ORDER   = ("A", "C", "B")
+CHAIN_LENGTHS = {"A": 372, "C": 372, "B": 176}
+CHAIN_GAP     = 30
 _RESIDUE_RE    = re.compile(
     r"(?:[A-Z]:)?(?P<chain>[A-Z]):(?P<name>[A-Z0-9]{3}):(?P<num>-?\d+)"
 )
@@ -302,20 +365,45 @@ def scan_decomp(root: Path, cond_state: str) -> pd.DataFrame:
 def chain_offsets() -> Dict[str, int]:
     off: int = 0
     offsets: Dict[str, int] = {}
-    for ch in _CHAIN_ORDER:
+    for ch in CHAIN_ORDER:
         offsets[ch] = off
-        off += _CHAIN_LENGTHS[ch] + _CHAIN_GAP
+        off += CHAIN_LENGTHS[ch] + CHAIN_GAP
     return offsets
 
 
 def axis_boundaries() -> List[float]:
     boundaries: List[float] = []
     off = 0.0
-    for i, ch in enumerate(_CHAIN_ORDER):
-        off += _CHAIN_LENGTHS[ch] + _CHAIN_GAP
-        if i < len(_CHAIN_ORDER) - 1:
-            boundaries.append(off + 1.0)  # "0" position of the next chain
+    for i, ch in enumerate(CHAIN_ORDER):
+        off += CHAIN_LENGTHS[ch] + CHAIN_GAP
+        if i < len(CHAIN_ORDER) - 1:
+            boundaries.append(off + 1.0)
     return boundaries
+
+
+import matplotlib.pyplot as _plt
+
+
+def apply_protein_axis(ax: _plt.Axes, vline_ymin: float = 0.0) -> None:
+    """Apply chain-segmented x-axis ticks and boundary vlines to *ax*."""
+    off, ticks, labels = 0.0, [], []
+    for ch in CHAIN_ORDER:
+        tick2 = 259 if ch in ("A", "C") else 176
+        specs = [(off + 1, "0"), (off + tick2, str(tick2))]
+        ticks.extend(p for p, _ in specs)
+        labels.extend(l for _, l in specs)
+        off += CHAIN_LENGTHS[ch] + CHAIN_GAP
+    ax.set_xticks(ticks)
+    ax.set_xticklabels(labels)
+    ax.tick_params(axis="x", pad=6)
+    for i, b in enumerate(axis_boundaries()):
+        is_last = (i == len(axis_boundaries()) - 1)
+        ax.axvline(b, ymin=vline_ymin,
+                   linestyle="--" if is_last else ":",
+                   linewidth=1.4 if is_last else 0.8,
+                   alpha=0.85 if is_last else 0.4,
+                   color="black" if is_last else "gray",
+                   zorder=0)
 
 
 # ── Salt bridge residue helpers ───────────────────────────────────────────────
@@ -409,6 +497,46 @@ def load_medioid_data(medioid_root: Path, cond_states: Sequence[str],
 
 
 # ── Contact loading ───────────────────────────────────────────────────────────
+
+def build_contacts_csv(
+    contacts_rep_root: Dict[str, Path],
+    conditions: Sequence[str],
+    reps: Sequence[str],
+    contacts_csv: Path,
+    interaction_type: str = "saltbridge",
+) -> None:
+    """Build a wide-format contacts CSV from per-replicate edge lists.
+
+    Reads edge_list_by_type.tsv for each (condition, replicate), filters to
+    *interaction_type*, pivots to wide format, and writes *contacts_csv*.
+    Skips if the file already exists.
+    """
+    if contacts_csv.exists():
+        print(f"Using existing contacts CSV: {contacts_csv}")
+        return
+    frames: Dict[str, pd.DataFrame] = {}
+    for cs in conditions:
+        for rep in reps:
+            tsv = contacts_rep_root[cs] / rep / "edge_list_by_type.tsv"
+            if not tsv.exists():
+                print(f"  Missing: {tsv}")
+                continue
+            raw = pd.read_csv(tsv, sep="\t")
+            sb = raw[raw["interaction_type"] == interaction_type][
+                ["residA", "residB", "occupancy"]
+            ].copy()
+            col = f"{cs}_{rep}_occ"
+            sb = sb.rename(columns={"residA": "res_i", "residB": "res_j",
+                                    "occupancy": col})
+            frames[f"{cs}_{rep}"] = sb.set_index(["res_i", "res_j"])
+    if frames:
+        wide = pd.concat(frames.values(), axis=1).reset_index().fillna(0.0)
+        contacts_csv.parent.mkdir(parents=True, exist_ok=True)
+        wide.to_csv(contacts_csv, index=False)
+        print(f"Saved {len(wide)} {interaction_type} pairs → {contacts_csv}")
+    else:
+        print(f"No edge list data found for {interaction_type}.")
+
 
 def load_contacts(csv_path: Path) -> pd.DataFrame:
     """Load a salt bridge contacts CSV (wide format with per-rep occupancy cols)."""
