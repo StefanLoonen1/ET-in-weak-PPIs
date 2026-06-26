@@ -26,7 +26,7 @@ conda activate gmxMMPBSA
 
 mpirun -np 16 gmx_MMPBSA \
     -O -i "mmpbsa.in" \
-    -cs "npt.tpr" \
+    -cs "md.tpr" \
     -ct "md_whole_nojump_100_restart.xtc" \
     -ci "index.ndx" \
     -cg 5 6 \

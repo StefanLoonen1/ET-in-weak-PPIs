@@ -16,7 +16,7 @@ TRAJ_DIR="."
 
 module load 2024 GROMACS/2024.3-foss-2024a-CUDA-12.6.0-PLUMED-2.9.2
 
-TPR="$TRAJ_DIR/npt.tpr"
+TPR="$TRAJ_DIR/md.tpr"
 XTC="$TRAJ_DIR/md_whole_nojump.xtc"
 OUTDIR="$TRAJ_DIR/clustering"
 TOP_N_CLUSTERS=20

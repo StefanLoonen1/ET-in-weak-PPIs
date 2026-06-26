@@ -14,7 +14,7 @@ set -euo pipefail
 
 module load 2024 GROMACS/2024.3-foss-2024a-CUDA-12.6.0-PLUMED-2.9.2
 
-TPR="npt.tpr"
+TPR="md.tpr"
 XTC="md_whole_nojump.xtc"
 NDX="index.ndx"
 
