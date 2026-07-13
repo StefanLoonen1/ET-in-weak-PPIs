@@ -57,21 +57,19 @@ def set_pub_style(
     })
 
 
-def locate_outputs_root(search_name: str = "fes-cluster-enzymes") -> Path:
-    """Walk up the directory tree from this file to find the simulation Outputs dir.
+def locate_outputs_root() -> Path:
+    """Return the Outputs/ directory of this repository (ET in weak PPIs).
 
-    Searches for <ancestor>/Projects/<search_name>/IspG/WP0_clean/Outputs/.
-    Raises FileNotFoundError with a helpful message if not found.
+    Resolved relative to this file: <repo_root>/Outputs.
     """
-    for p in Path(__file__).parents:
-        candidate = p / "Projects" / search_name / "IspG" / "WP0_clean" / "Outputs"
-        if candidate.exists():
-            return candidate
-    raise FileNotFoundError(
-        f"Cannot locate Outputs directory via auto-search.\n"
-        f"Expected: <PhD root>/Projects/{search_name}/IspG/WP0_clean/Outputs/\n"
-        f"Set OUTPUTS_ROOT manually in the notebook constants cell."
-    )
+    outputs = Path(__file__).resolve().parents[2] / "Outputs"
+    if not outputs.exists():
+        raise FileNotFoundError(
+            f"Cannot locate Outputs directory.\n"
+            f"Expected: {outputs}\n"
+            f"Set OUTPUTS_ROOT manually in the notebook constants cell."
+        )
+    return outputs
 
 
 import math

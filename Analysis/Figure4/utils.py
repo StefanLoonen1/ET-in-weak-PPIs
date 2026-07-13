@@ -57,21 +57,19 @@ def set_pub_style(
     })
 
 
-def locate_outputs_root(search_name: str = "fes-cluster-enzymes") -> Path:
-    """Walk up the directory tree from this file to find the simulation Outputs dir.
+def locate_outputs_root() -> Path:
+    """Return the Outputs/ directory of this repository (ET in weak PPIs).
 
-    Searches for <ancestor>/Projects/<search_name>/IspG/WP0_clean/Outputs/.
-    Raises FileNotFoundError with a helpful message if not found.
+    Resolved relative to this file: <repo_root>/Outputs.
     """
-    for p in Path(__file__).parents:
-        candidate = p / "Projects" / search_name / "IspG" / "WP0_clean" / "Outputs"
-        if candidate.exists():
-            return candidate
-    raise FileNotFoundError(
-        f"Cannot locate Outputs directory via auto-search.\n"
-        f"Expected: <PhD root>/Projects/{search_name}/IspG/WP0_clean/Outputs/\n"
-        f"Set OUTPUTS_ROOT manually in the notebook constants cell."
-    )
+    outputs = Path(__file__).resolve().parents[2] / "Outputs"
+    if not outputs.exists():
+        raise FileNotFoundError(
+            f"Cannot locate Outputs directory.\n"
+            f"Expected: {outputs}\n"
+            f"Set OUTPUTS_ROOT manually in the notebook constants cell."
+        )
+    return outputs
 
 
 import math
@@ -634,6 +632,31 @@ def read_mindis_xvg(path: Path) -> pd.DataFrame:
     df["time_ns"]  = df["time_ps"] * PS_TO_NS
     df["dist_ang"] = df["dist_nm"] * NM_TO_ANG
     return df
+
+
+def mindis_pdf_axes(figsize: Tuple[float, float] = (2.5, 2.0)) -> Tuple[_plt.Figure, _plt.Axes]:
+    """Create matplotlib axes styled for a donor-acceptor distance density plot."""
+    fig, ax = _plt.subplots(figsize=figsize)
+    ax.set_xlabel("Donor–acceptor distance (Å)")
+    ax.set_ylabel("Density")
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+    ax.spines["left"].set_linewidth(1.0)
+    ax.spines["bottom"].set_linewidth(1.0)
+    ax.tick_params(top=False, right=False)
+    ax.xaxis.grid(True, linewidth=0.5, alpha=0.25)
+    ax.set_axisbelow(True)
+    return fig, ax
+
+
+def plot_mindis_pdf(ax: _plt.Axes, vals: np.ndarray, color: str,
+                    dist_range: Tuple[float, float] = (4.0, 26.0), n_bins: int = 44,
+                    lw: float = 2.0, label: Optional[str] = None) -> None:
+    """Plot a step-histogram density of donor-acceptor distances onto *ax*."""
+    bins = np.linspace(dist_range[0], dist_range[1], n_bins + 1)
+    hist, edges = np.histogram(vals, bins=bins, density=True)
+    centers = (edges[:-1] + edges[1:]) / 2
+    ax.step(centers, hist, where="mid", color=color, linewidth=lw, alpha=0.90, label=label)
 
 
 def read_xvg_xy(path: Path) -> pd.DataFrame:

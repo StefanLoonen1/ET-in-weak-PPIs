@@ -10,10 +10,10 @@
 #SBATCH --mail-type=ALL
 #SBATCH --mail-user=s.loonen-2@tudelft.nl
 
-# Measures interface contacts for nsq_open (all 3 replicates) on the FULL
+# Measures interface contacts for nhq_open (all 3 replicates) on the FULL
 # (non-strided) trajectory md_whole_nojump.xtc.
 #
-# Outputs per rep go to nsq_open/rep*/  as:
+# Outputs per rep go to nhq_open/rep*/  as:
 #   interface_contacts_by_type_timeseries.tsv
 #   interaction_maps_counts.npz
 #   edge_list_by_type.tsv

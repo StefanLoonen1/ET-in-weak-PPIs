@@ -67,21 +67,19 @@ def set_pub_style(
     })
 
 
-def locate_outputs_root(search_name: str = "fes-cluster-enzymes") -> Path:
-    """Walk up the directory tree from this file to find the simulation Outputs dir.
+def locate_outputs_root() -> Path:
+    """Return the Outputs/ directory of this repository (ET in weak PPIs).
 
-    Searches for <ancestor>/Projects/<search_name>/IspG/WP0_clean/Outputs/.
-    Raises FileNotFoundError with a helpful message if not found.
+    Resolved relative to this file: <repo_root>/Outputs.
     """
-    for p in Path(__file__).parents:
-        candidate = p / "Projects" / search_name / "IspG" / "WP0_clean" / "Outputs"
-        if candidate.exists():
-            return candidate
-    raise FileNotFoundError(
-        f"Cannot locate Outputs directory via auto-search.\n"
-        f"Expected: <PhD root>/Projects/{search_name}/IspG/WP0_clean/Outputs/\n"
-        f"Set OUTPUTS_ROOT manually in the notebook constants cell."
-    )
+    outputs = Path(__file__).resolve().parents[2] / "Outputs"
+    if not outputs.exists():
+        raise FileNotFoundError(
+            f"Cannot locate Outputs directory.\n"
+            f"Expected: {outputs}\n"
+            f"Set OUTPUTS_ROOT manually in the notebook constants cell."
+        )
+    return outputs
 
 
 import re
@@ -154,27 +152,16 @@ def load_rmsd_data(
     ref_closed: Path,
 ) -> pd.DataFrame:
     """Load Cα RMSD results from cache CSV, or compute and cache them."""
-    import importlib
-    import sys as _sys
-
     rmsd_cache = out_dir / "rmsd" / "rmsd_results.csv"
     if rmsd_cache.exists():
         return pd.read_csv(rmsd_cache)
 
-    # Locate the fes-cluster-enzymes project root via locate_outputs_root() and
-    # add it to sys.path so the rmsd_structure_comparison module can be imported.
-    _fce_root = str(locate_outputs_root().parents[2])
-    if _fce_root not in _sys.path:
-        _sys.path.insert(0, _fce_root)
-
-    import IspG.WP0_clean.Analysis.scripts.rmsd_structure_comparison as _rsc
-    importlib.reload(_rsc)
-    return _rsc.run_comparison(
-        root=structure_root,
-        ref_2y0f=ref_open,
-        ref_4g9p=ref_closed,
-        outdir=out_dir / "rmsd",
-        methods=methods,
+    # rmsd_structure_comparison.py is not part of this repo (ET in weak PPIs) —
+    # RMSD results must be supplied via the cache CSV above.
+    raise FileNotFoundError(
+        f"RMSD cache not found: {rmsd_cache}\n"
+        f"This repo does not include the rmsd_structure_comparison script; "
+        f"generate {rmsd_cache} separately and place it there."
     )
 
 
