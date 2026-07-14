@@ -3,7 +3,7 @@
 Derives custom AMBER force-field parameters for the three non-standard residues
 in the system: FMN (multiple redox states), [4Fe–4S] cluster (two oxidation
 states), and the MEcPP substrate. Parameters are validated by short MD runs
-(Fig. 2B–E).
+(Fig. 2C–E).
 
 ## Layout
 
@@ -61,9 +61,10 @@ bonded parameters generated with `parmchk2`.
 ### [4Fe–4S] cluster
 ESP computed at UB3LYP with MK population analysis (`iop(6/50=1)` Gaussian
 keyword). Coordinating cysteines (C1O, C2O, C3O) included in the charge-fitting
-system to capture the metal–ligand polarisation. PBC-MCPBPY used for metal
-coordination geometry. Parameters validated against crystal structures 2y0f and
-4g9p — see `Testing_FeS_parameters/`.
+system to capture the metal–ligand polarisation. MCPB.py (Metal Center
+Parameter Builder) used for the metal coordination geometry and Seminario
+bonded-parameter derivation. Parameters validated against crystal structures
+2y0f and 4g9p — see `Testing_FeS_parameters/`.
 
 ### MEcPP
 Geometry optimised at B3LYP/6-31G*. RESP charges from HF/6-31G* MK ESP.

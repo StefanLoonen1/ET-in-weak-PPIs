@@ -84,13 +84,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -98,7 +98,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -128,7 +128,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -156,7 +156,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -221,8 +221,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Wed Jan 14 17:59:37 2026
 
@@ -340,13 +340,13 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 > 
 > source leaprc.water.opc
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
 >> #
 >> #  Load OPC water model and ions for OPC + Li/Merz ion parameters
 >> #  (-1 to +4, 12-6 normal usage set)
@@ -418,7 +418,7 @@ AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 >>     { "EP"   ""    "sp3" }
 >> }
 >> loadOff atomic_ions.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
 Loading: AG
 Loading: AL
 Loading: Ag
@@ -487,7 +487,7 @@ Loading: YB2
 Loading: ZN
 Loading: Zr
 >> loadOff solvents.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
 Loading: CHCL3BOX
 Loading: DC4
 Loading: FB3
@@ -523,13 +523,13 @@ Loading: TPF
 >> HOH = OPC
 >> WAT = OPC
 >> loadAmberParams frcmod.opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
 Reading force field modification type file (frcmod)
 Reading title:
 Parameters for OPC water (JPCL, 2014, 5 (21), pp 3863-3871)
 (UNKNOWN ATOM TYPE: EP)
 >> loadAmberParams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -570,7 +570,7 @@ Loading Mol2 file: ./FMN_nhq_geometry_resp_atomnames.mol2
 Reading MOLECULE named MOL
 > 
 > loadamberparams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -612,54 +612,54 @@ Mapped residue LYS, term: Terminal/last, seq. number: 920 to: CLYS.
 > savepdb mol MOL_dry.pdb
 Writing pdb file: MOL_dry.pdb
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CALA -> ALA
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 > saveamberparm mol MOL_dry.prmtop MOL_dry.inpcrd
 Checking Unit.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.639 angstroms between SG and FE2 atoms:
 -------  .R<CM1 270>.A<SG 8> and .R<SF4 922>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.510 angstroms between SG and FE1 atoms:
 -------  .R<CM2 273>.A<SG 8> and .R<SF4 922>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.648 angstroms between SG and FE3 atoms:
 -------  .R<CM3 305>.A<SG 8> and .R<SF4 922>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.640 angstroms between SG and FE2 atoms:
 -------  .R<CM1 819>.A<SG 8> and .R<SF4 923>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.511 angstroms between SG and FE1 atoms:
 -------  .R<CM2 822>.A<SG 8> and .R<SF4 923>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.650 angstroms between SG and FE3 atoms:
 -------  .R<CM3 854>.A<SG 8> and .R<SF4 923>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 The unperturbed charge of the unit (-32.000002) is not zero.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 Ignoring the warnings from Unit Checking.
 
 Building topology.
@@ -668,99 +668,99 @@ Building bond parameters.
 Building angle parameters.
 Building proper torsion parameters.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14307 14308 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14306 14308 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14306 14307 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14305 14308 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14305 14306 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14305 14307 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14303 14304 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14302 14304 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14302 14303 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14301 14304 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14301 14302 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14301 14303 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14315 14316 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14314 14316 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14314 14315 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14313 14316 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14313 14314 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14313 14315 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14311 14312 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14310 14312 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14310 14311 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14309 14312 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14309 14310 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14309 14311 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 Building improper torsion parameters.
@@ -876,7 +876,7 @@ Placed Na+ in mol at (-35.42, 14.53, -12.09).
 Done adding ions.
 > addions mol Cl- 0
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 addIons: 1st Ion & target unit have charges of the same sign:
      unit charge = -2e-06; ion1 charge = -1;
      can't neutralize.
@@ -884,51 +884,51 @@ addIons: 1st Ion & target unit have charges of the same sign:
 Writing pdb file: MOL_solv.pdb
    printing CRYST1 record to PDB file with box info
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CALA -> ALA
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 > saveamberparm mol MOL_solv.prmtop MOL_solv.inpcrd
 Checking Unit.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.639 angstroms between SG and FE2 atoms:
 -------  .R<CM1 270>.A<SG 8> and .R<SF4 922>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.510 angstroms between SG and FE1 atoms:
 -------  .R<CM2 273>.A<SG 8> and .R<SF4 922>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.648 angstroms between SG and FE3 atoms:
 -------  .R<CM3 305>.A<SG 8> and .R<SF4 922>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.640 angstroms between SG and FE2 atoms:
 -------  .R<CM1 819>.A<SG 8> and .R<SF4 923>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.511 angstroms between SG and FE1 atoms:
 -------  .R<CM2 822>.A<SG 8> and .R<SF4 923>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.650 angstroms between SG and FE3 atoms:
 -------  .R<CM3 854>.A<SG 8> and .R<SF4 923>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 Ignoring the warnings from Unit Checking.
 
 Building topology.
@@ -937,99 +937,99 @@ Building bond parameters.
 Building angle parameters.
 Building proper torsion parameters.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14307 14308 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14306 14308 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14306 14307 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14305 14308 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14305 14306 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14305 14307 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14303 14304 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14302 14304 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14302 14303 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14301 14304 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14301 14302 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14301 14303 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14315 14316 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14314 14316 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14314 14315 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14313 14316 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14313 14314 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14313 14315 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14311 14312 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14310 14312 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14310 14311 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14309 14312 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14309 14310 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14309 14311 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 Building improper torsion parameters.
@@ -1143,13 +1143,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -1157,7 +1157,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -1187,7 +1187,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -1215,7 +1215,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -1280,8 +1280,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Thu Jan 15 16:03:59 2026
 
@@ -1399,13 +1399,13 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 > 
 > source leaprc.water.opc
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
 >> #
 >> #  Load OPC water model and ions for OPC + Li/Merz ion parameters
 >> #  (-1 to +4, 12-6 normal usage set)
@@ -1477,7 +1477,7 @@ AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 >>     { "EP"   ""    "sp3" }
 >> }
 >> loadOff atomic_ions.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
 Loading: AG
 Loading: AL
 Loading: Ag
@@ -1546,7 +1546,7 @@ Loading: YB2
 Loading: ZN
 Loading: Zr
 >> loadOff solvents.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
 Loading: CHCL3BOX
 Loading: DC4
 Loading: FB3
@@ -1582,13 +1582,13 @@ Loading: TPF
 >> HOH = OPC
 >> WAT = OPC
 >> loadAmberParams frcmod.opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
 Reading force field modification type file (frcmod)
 Reading title:
 Parameters for OPC water (JPCL, 2014, 5 (21), pp 3863-3871)
 (UNKNOWN ATOM TYPE: EP)
 >> loadAmberParams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -1629,7 +1629,7 @@ Loading Mol2 file: ./FMN_nhq_geometry_resp_atomnames.mol2
 Reading MOLECULE named MOL
 > 
 > loadamberparams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -1671,54 +1671,54 @@ Starting new chain with MOL
 > savepdb mol nhq_open_dry.pdb
 Writing pdb file: nhq_open_dry.pdb
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CALA -> ALA
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 > saveamberparm mol nhq_open_dry.prmtop nhq_open_dry.inpcrd
 Checking Unit.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.639 angstroms between SG and FE2 atoms:
 -------  .R<CM1 270>.A<SG 8> and .R<SF4 921>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.510 angstroms between SG and FE1 atoms:
 -------  .R<CM2 273>.A<SG 8> and .R<SF4 921>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.648 angstroms between SG and FE3 atoms:
 -------  .R<CM3 305>.A<SG 8> and .R<SF4 921>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.640 angstroms between SG and FE2 atoms:
 -------  .R<CM1 818>.A<SG 8> and .R<SF4 922>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.511 angstroms between SG and FE1 atoms:
 -------  .R<CM2 821>.A<SG 8> and .R<SF4 922>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.650 angstroms between SG and FE3 atoms:
 -------  .R<CM3 853>.A<SG 8> and .R<SF4 922>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 The unperturbed charge of the unit (-32.000002) is not zero.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 Ignoring the warnings from Unit Checking.
 
 Building topology.
@@ -1727,99 +1727,99 @@ Building bond parameters.
 Building angle parameters.
 Building proper torsion parameters.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14255 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14254 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14251 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14250 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14263 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14262 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14259 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14258 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 Building improper torsion parameters.
@@ -1935,7 +1935,7 @@ Placed Na+ in mol at (31.55, -26.88, -28.08).
 Done adding ions.
 > addions mol Cl- 0
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 addIons: 1st Ion & target unit have charges of the same sign:
      unit charge = -2e-06; ion1 charge = -1;
      can't neutralize.
@@ -1943,51 +1943,51 @@ addIons: 1st Ion & target unit have charges of the same sign:
 Writing pdb file: nhq_open_solv.pdb
    printing CRYST1 record to PDB file with box info
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CALA -> ALA
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 > saveamberparm mol nhq_open_solv.prmtop nhq_open_solv.inpcrd
 Checking Unit.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.639 angstroms between SG and FE2 atoms:
 -------  .R<CM1 270>.A<SG 8> and .R<SF4 921>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.510 angstroms between SG and FE1 atoms:
 -------  .R<CM2 273>.A<SG 8> and .R<SF4 921>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.648 angstroms between SG and FE3 atoms:
 -------  .R<CM3 305>.A<SG 8> and .R<SF4 921>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.640 angstroms between SG and FE2 atoms:
 -------  .R<CM1 818>.A<SG 8> and .R<SF4 922>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.511 angstroms between SG and FE1 atoms:
 -------  .R<CM2 821>.A<SG 8> and .R<SF4 922>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.650 angstroms between SG and FE3 atoms:
 -------  .R<CM3 853>.A<SG 8> and .R<SF4 922>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 Ignoring the warnings from Unit Checking.
 
 Building topology.
@@ -1996,99 +1996,99 @@ Building bond parameters.
 Building angle parameters.
 Building proper torsion parameters.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14255 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14254 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14251 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14250 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14263 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14262 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14259 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14258 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 Building improper torsion parameters.
@@ -2202,13 +2202,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -2216,7 +2216,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -2246,7 +2246,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -2274,7 +2274,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -2339,8 +2339,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Thu Jan 15 17:31:37 2026
 
@@ -2458,13 +2458,13 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 > 
 > source leaprc.water.opc
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
 >> #
 >> #  Load OPC water model and ions for OPC + Li/Merz ion parameters
 >> #  (-1 to +4, 12-6 normal usage set)
@@ -2536,7 +2536,7 @@ AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 >>     { "EP"   ""    "sp3" }
 >> }
 >> loadOff atomic_ions.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
 Loading: AG
 Loading: AL
 Loading: Ag
@@ -2605,7 +2605,7 @@ Loading: YB2
 Loading: ZN
 Loading: Zr
 >> loadOff solvents.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
 Loading: CHCL3BOX
 Loading: DC4
 Loading: FB3
@@ -2641,13 +2641,13 @@ Loading: TPF
 >> HOH = OPC
 >> WAT = OPC
 >> loadAmberParams frcmod.opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
 Reading force field modification type file (frcmod)
 Reading title:
 Parameters for OPC water (JPCL, 2014, 5 (21), pp 3863-3871)
 (UNKNOWN ATOM TYPE: EP)
 >> loadAmberParams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -2688,7 +2688,7 @@ Loading Mol2 file: ./FMN_nhq_geometry_resp_atomnames.mol2
 Reading MOLECULE named MOL
 > 
 > loadamberparams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -2730,54 +2730,54 @@ Starting new chain with MOL
 > savepdb mol nhq_open_dry.pdb
 Writing pdb file: nhq_open_dry.pdb
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CALA -> ALA
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 > saveamberparm mol nhq_open_dry.prmtop nhq_open_dry.inpcrd
 Checking Unit.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.639 angstroms between SG and FE2 atoms:
 -------  .R<CM1 270>.A<SG 8> and .R<SF4 921>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.510 angstroms between SG and FE1 atoms:
 -------  .R<CM2 273>.A<SG 8> and .R<SF4 921>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.648 angstroms between SG and FE3 atoms:
 -------  .R<CM3 305>.A<SG 8> and .R<SF4 921>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.640 angstroms between SG and FE2 atoms:
 -------  .R<CM1 818>.A<SG 8> and .R<SF4 922>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.511 angstroms between SG and FE1 atoms:
 -------  .R<CM2 821>.A<SG 8> and .R<SF4 922>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.650 angstroms between SG and FE3 atoms:
 -------  .R<CM3 853>.A<SG 8> and .R<SF4 922>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 The unperturbed charge of the unit (-32.000002) is not zero.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 Ignoring the warnings from Unit Checking.
 
 Building topology.
@@ -2786,99 +2786,99 @@ Building bond parameters.
 Building angle parameters.
 Building proper torsion parameters.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14255 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14254 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14251 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14250 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14263 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14262 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14259 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14258 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 Building improper torsion parameters.
@@ -2994,7 +2994,7 @@ Placed Na+ in mol at (31.55, -26.88, -28.08).
 Done adding ions.
 > addions mol Cl- 0
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 addIons: 1st Ion & target unit have charges of the same sign:
      unit charge = -2e-06; ion1 charge = -1;
      can't neutralize.
@@ -3002,51 +3002,51 @@ addIons: 1st Ion & target unit have charges of the same sign:
 Writing pdb file: nhq_open_solv.pdb
    printing CRYST1 record to PDB file with box info
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CALA -> ALA
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 > saveamberparm mol nhq_open_solv.prmtop nhq_open_solv.inpcrd
 Checking Unit.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.639 angstroms between SG and FE2 atoms:
 -------  .R<CM1 270>.A<SG 8> and .R<SF4 921>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.510 angstroms between SG and FE1 atoms:
 -------  .R<CM2 273>.A<SG 8> and .R<SF4 921>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.648 angstroms between SG and FE3 atoms:
 -------  .R<CM3 305>.A<SG 8> and .R<SF4 921>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.640 angstroms between SG and FE2 atoms:
 -------  .R<CM1 818>.A<SG 8> and .R<SF4 922>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.511 angstroms between SG and FE1 atoms:
 -------  .R<CM2 821>.A<SG 8> and .R<SF4 922>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.650 angstroms between SG and FE3 atoms:
 -------  .R<CM3 853>.A<SG 8> and .R<SF4 922>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 Ignoring the warnings from Unit Checking.
 
 Building topology.
@@ -3055,99 +3055,99 @@ Building bond parameters.
 Building angle parameters.
 Building proper torsion parameters.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14255 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14254 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14251 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14250 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14263 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14262 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14259 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14258 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 Building improper torsion parameters.
@@ -3261,13 +3261,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -3275,7 +3275,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -3305,7 +3305,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -3333,7 +3333,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -3398,8 +3398,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Thu Jan 15 17:32:59 2026
 
@@ -3517,13 +3517,13 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 > 
 > source leaprc.water.opc
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
 >> #
 >> #  Load OPC water model and ions for OPC + Li/Merz ion parameters
 >> #  (-1 to +4, 12-6 normal usage set)
@@ -3595,7 +3595,7 @@ AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 >>     { "EP"   ""    "sp3" }
 >> }
 >> loadOff atomic_ions.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
 Loading: AG
 Loading: AL
 Loading: Ag
@@ -3664,7 +3664,7 @@ Loading: YB2
 Loading: ZN
 Loading: Zr
 >> loadOff solvents.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
 Loading: CHCL3BOX
 Loading: DC4
 Loading: FB3
@@ -3700,13 +3700,13 @@ Loading: TPF
 >> HOH = OPC
 >> WAT = OPC
 >> loadAmberParams frcmod.opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
 Reading force field modification type file (frcmod)
 Reading title:
 Parameters for OPC water (JPCL, 2014, 5 (21), pp 3863-3871)
 (UNKNOWN ATOM TYPE: EP)
 >> loadAmberParams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -3747,7 +3747,7 @@ Loading Mol2 file: ./FMN_nhq_geometry_resp_atomnames.mol2
 Reading MOLECULE named FMN
 > 
 > loadamberparams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -3789,54 +3789,54 @@ Starting new chain with FMN
 > savepdb mol nhq_open_dry.pdb
 Writing pdb file: nhq_open_dry.pdb
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CALA -> ALA
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 > saveamberparm mol nhq_open_dry.prmtop nhq_open_dry.inpcrd
 Checking Unit.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.639 angstroms between SG and FE2 atoms:
 -------  .R<CM1 270>.A<SG 8> and .R<SF4 921>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.510 angstroms between SG and FE1 atoms:
 -------  .R<CM2 273>.A<SG 8> and .R<SF4 921>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.648 angstroms between SG and FE3 atoms:
 -------  .R<CM3 305>.A<SG 8> and .R<SF4 921>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.640 angstroms between SG and FE2 atoms:
 -------  .R<CM1 818>.A<SG 8> and .R<SF4 922>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.511 angstroms between SG and FE1 atoms:
 -------  .R<CM2 821>.A<SG 8> and .R<SF4 922>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.650 angstroms between SG and FE3 atoms:
 -------  .R<CM3 853>.A<SG 8> and .R<SF4 922>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 The unperturbed charge of the unit (-32.000002) is not zero.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 Ignoring the warnings from Unit Checking.
 
 Building topology.
@@ -3845,99 +3845,99 @@ Building bond parameters.
 Building angle parameters.
 Building proper torsion parameters.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14255 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14254 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14251 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14250 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14263 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14262 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14259 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14258 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 Building improper torsion parameters.
@@ -4053,7 +4053,7 @@ Placed Na+ in mol at (31.55, -26.88, -28.08).
 Done adding ions.
 > addions mol Cl- 0
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 addIons: 1st Ion & target unit have charges of the same sign:
      unit charge = -2e-06; ion1 charge = -1;
      can't neutralize.
@@ -4061,51 +4061,51 @@ addIons: 1st Ion & target unit have charges of the same sign:
 Writing pdb file: nhq_open_solv.pdb
    printing CRYST1 record to PDB file with box info
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CALA -> ALA
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 > saveamberparm mol nhq_open_solv.prmtop nhq_open_solv.inpcrd
 Checking Unit.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.639 angstroms between SG and FE2 atoms:
 -------  .R<CM1 270>.A<SG 8> and .R<SF4 921>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.510 angstroms between SG and FE1 atoms:
 -------  .R<CM2 273>.A<SG 8> and .R<SF4 921>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.648 angstroms between SG and FE3 atoms:
 -------  .R<CM3 305>.A<SG 8> and .R<SF4 921>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.640 angstroms between SG and FE2 atoms:
 -------  .R<CM1 818>.A<SG 8> and .R<SF4 922>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.511 angstroms between SG and FE1 atoms:
 -------  .R<CM2 821>.A<SG 8> and .R<SF4 922>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.650 angstroms between SG and FE3 atoms:
 -------  .R<CM3 853>.A<SG 8> and .R<SF4 922>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 Ignoring the warnings from Unit Checking.
 
 Building topology.
@@ -4114,99 +4114,99 @@ Building bond parameters.
 Building angle parameters.
 Building proper torsion parameters.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14255 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14254 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14251 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14250 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14263 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14262 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14259 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14258 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 Building improper torsion parameters.
@@ -4320,13 +4320,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -4334,7 +4334,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -4364,7 +4364,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -4392,7 +4392,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -4457,8 +4457,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Tue Apr  7 16:30:54 2026
 
@@ -4576,25 +4576,25 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: M1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y2 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: END - ignoring
 > 
 > source leaprc.water.opc
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
 >> #
 >> #  Load OPC water model and ions for OPC + Li/Merz ion parameters
 >> #  (-1 to +4, 12-6 normal usage set)
@@ -4666,7 +4666,7 @@ No mass was defined for non-bond atom type: END - ignoring
 >>     { "EP"   ""    "sp3" }
 >> }
 >> loadOff atomic_ions.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
 Loading: AG
 Loading: AL
 Loading: Ag
@@ -4735,7 +4735,7 @@ Loading: YB2
 Loading: ZN
 Loading: Zr
 >> loadOff solvents.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
 Loading: CHCL3BOX
 Loading: DC4
 Loading: FB3
@@ -4771,13 +4771,13 @@ Loading: TPF
 >> HOH = OPC
 >> WAT = OPC
 >> loadAmberParams frcmod.opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
 Reading force field modification type file (frcmod)
 Reading title:
 Parameters for OPC water (JPCL, 2014, 5 (21), pp 3863-3871)
 (UNKNOWN ATOM TYPE: EP)
 >> loadAmberParams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -4818,7 +4818,7 @@ Loading Mol2 file: ./FMN_nhq_geometry_resp_atomnames.mol2
 Reading MOLECULE named FMN
 > 
 > loadamberparams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -4860,54 +4860,54 @@ Starting new chain with FMN
 > savepdb mol nhq_open_dry.pdb
 Writing pdb file: nhq_open_dry.pdb
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CALA -> ALA
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 > saveamberparm mol nhq_open_dry.prmtop nhq_open_dry.inpcrd
 Checking Unit.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.639 angstroms between SG and FE2 atoms:
 -------  .R<CYM 270>.A<SG 8> and .R<SF4 921>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.510 angstroms between SG and FE1 atoms:
 -------  .R<CYM 273>.A<SG 8> and .R<SF4 921>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.648 angstroms between SG and FE3 atoms:
 -------  .R<CYM 305>.A<SG 8> and .R<SF4 921>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.640 angstroms between SG and FE2 atoms:
 -------  .R<CYM 818>.A<SG 8> and .R<SF4 922>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.511 angstroms between SG and FE1 atoms:
 -------  .R<CYM 821>.A<SG 8> and .R<SF4 922>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.650 angstroms between SG and FE3 atoms:
 -------  .R<CYM 853>.A<SG 8> and .R<SF4 922>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 The unperturbed charge of the unit (-36.000000) is not zero.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 Ignoring the warnings from Unit Checking.
 
 Building topology.
@@ -4916,99 +4916,99 @@ Building bond parameters.
 Building angle parameters.
 Building proper torsion parameters.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14255 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14254 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14251 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14250 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14263 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14262 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14259 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14258 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 Building improper torsion parameters.
@@ -5130,7 +5130,7 @@ Placed Na+ in mol at (-39.97, 19.17, 42.26).
 Done adding ions.
 > addions mol Cl- 0
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 addIons: 1st Ion & target unit have charges of the same sign:
      unit charge = -2.91323e-13; ion1 charge = -1;
      can't neutralize.
@@ -5138,51 +5138,51 @@ addIons: 1st Ion & target unit have charges of the same sign:
 Writing pdb file: nhq_open_solv.pdb
    printing CRYST1 record to PDB file with box info
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CALA -> ALA
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 > saveamberparm mol nhq_open_solv.prmtop nhq_open_solv.inpcrd
 Checking Unit.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.639 angstroms between SG and FE2 atoms:
 -------  .R<CYM 270>.A<SG 8> and .R<SF4 921>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.510 angstroms between SG and FE1 atoms:
 -------  .R<CYM 273>.A<SG 8> and .R<SF4 921>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.648 angstroms between SG and FE3 atoms:
 -------  .R<CYM 305>.A<SG 8> and .R<SF4 921>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.640 angstroms between SG and FE2 atoms:
 -------  .R<CYM 818>.A<SG 8> and .R<SF4 922>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.511 angstroms between SG and FE1 atoms:
 -------  .R<CYM 821>.A<SG 8> and .R<SF4 922>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.650 angstroms between SG and FE3 atoms:
 -------  .R<CYM 853>.A<SG 8> and .R<SF4 922>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 Ignoring the warnings from Unit Checking.
 
 Building topology.
@@ -5191,99 +5191,99 @@ Building bond parameters.
 Building angle parameters.
 Building proper torsion parameters.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14255 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14254 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14251 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14250 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14263 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14262 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14259 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14258 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 Building improper torsion parameters.
@@ -5395,13 +5395,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -5409,7 +5409,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -5439,7 +5439,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -5467,7 +5467,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -5532,8 +5532,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Tue Apr  7 16:46:44 2026
 
@@ -5651,25 +5651,25 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: M1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y2 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: END - ignoring
 > 
 > source leaprc.water.opc
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
 >> #
 >> #  Load OPC water model and ions for OPC + Li/Merz ion parameters
 >> #  (-1 to +4, 12-6 normal usage set)
@@ -5741,7 +5741,7 @@ No mass was defined for non-bond atom type: END - ignoring
 >>     { "EP"   ""    "sp3" }
 >> }
 >> loadOff atomic_ions.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
 Loading: AG
 Loading: AL
 Loading: Ag
@@ -5810,7 +5810,7 @@ Loading: YB2
 Loading: ZN
 Loading: Zr
 >> loadOff solvents.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
 Loading: CHCL3BOX
 Loading: DC4
 Loading: FB3
@@ -5846,13 +5846,13 @@ Loading: TPF
 >> HOH = OPC
 >> WAT = OPC
 >> loadAmberParams frcmod.opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
 Reading force field modification type file (frcmod)
 Reading title:
 Parameters for OPC water (JPCL, 2014, 5 (21), pp 3863-3871)
 (UNKNOWN ATOM TYPE: EP)
 >> loadAmberParams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -5893,7 +5893,7 @@ Loading Mol2 file: ./FMN_nhq_geometry_resp_atomnames.mol2
 Reading MOLECULE named FMN
 > 
 > loadamberparams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -5935,54 +5935,54 @@ Starting new chain with FMN
 > savepdb mol nhq_open_dry.pdb
 Writing pdb file: nhq_open_dry.pdb
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CALA -> ALA
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 > saveamberparm mol nhq_open_dry.prmtop nhq_open_dry.inpcrd
 Checking Unit.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.639 angstroms between SG and FE2 atoms:
 -------  .R<CM1 270>.A<SG 8> and .R<SF4 921>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.510 angstroms between SG and FE1 atoms:
 -------  .R<CM2 273>.A<SG 8> and .R<SF4 921>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.648 angstroms between SG and FE3 atoms:
 -------  .R<CM3 305>.A<SG 8> and .R<SF4 921>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.640 angstroms between SG and FE2 atoms:
 -------  .R<CM1 818>.A<SG 8> and .R<SF4 922>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.511 angstroms between SG and FE1 atoms:
 -------  .R<CM2 821>.A<SG 8> and .R<SF4 922>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.650 angstroms between SG and FE3 atoms:
 -------  .R<CM3 853>.A<SG 8> and .R<SF4 922>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 The unperturbed charge of the unit (-36.000000) is not zero.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 Ignoring the warnings from Unit Checking.
 
 Building topology.
@@ -5991,99 +5991,99 @@ Building bond parameters.
 Building angle parameters.
 Building proper torsion parameters.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14255 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14254 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14251 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14250 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14263 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14262 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14259 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14258 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 Building improper torsion parameters.
@@ -6207,7 +6207,7 @@ Placed Na+ in mol at (-39.97, 19.17, 42.26).
 Done adding ions.
 > addions mol Cl- 0
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 addIons: 1st Ion & target unit have charges of the same sign:
      unit charge = -2.91323e-13; ion1 charge = -1;
      can't neutralize.
@@ -6215,51 +6215,51 @@ addIons: 1st Ion & target unit have charges of the same sign:
 Writing pdb file: nhq_open_solv.pdb
    printing CRYST1 record to PDB file with box info
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CALA -> ALA
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 > saveamberparm mol nhq_open_solv.prmtop nhq_open_solv.inpcrd
 Checking Unit.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.639 angstroms between SG and FE2 atoms:
 -------  .R<CM1 270>.A<SG 8> and .R<SF4 921>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.510 angstroms between SG and FE1 atoms:
 -------  .R<CM2 273>.A<SG 8> and .R<SF4 921>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.648 angstroms between SG and FE3 atoms:
 -------  .R<CM3 305>.A<SG 8> and .R<SF4 921>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.640 angstroms between SG and FE2 atoms:
 -------  .R<CM1 818>.A<SG 8> and .R<SF4 922>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.511 angstroms between SG and FE1 atoms:
 -------  .R<CM2 821>.A<SG 8> and .R<SF4 922>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.650 angstroms between SG and FE3 atoms:
 -------  .R<CM3 853>.A<SG 8> and .R<SF4 922>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 Ignoring the warnings from Unit Checking.
 
 Building topology.
@@ -6268,99 +6268,99 @@ Building bond parameters.
 Building angle parameters.
 Building proper torsion parameters.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14255 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14254 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14251 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14250 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14263 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14262 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14259 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14258 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 Building improper torsion parameters.
@@ -6474,13 +6474,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -6488,7 +6488,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -6518,7 +6518,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -6546,7 +6546,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -6611,8 +6611,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Thu Apr  9 15:29:57 2026
 
@@ -6730,25 +6730,25 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: M1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y2 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: END - ignoring
 > 
 > source leaprc.water.opc
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
 >> #
 >> #  Load OPC water model and ions for OPC + Li/Merz ion parameters
 >> #  (-1 to +4, 12-6 normal usage set)
@@ -6820,7 +6820,7 @@ No mass was defined for non-bond atom type: END - ignoring
 >>     { "EP"   ""    "sp3" }
 >> }
 >> loadOff atomic_ions.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
 Loading: AG
 Loading: AL
 Loading: Ag
@@ -6889,7 +6889,7 @@ Loading: YB2
 Loading: ZN
 Loading: Zr
 >> loadOff solvents.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
 Loading: CHCL3BOX
 Loading: DC4
 Loading: FB3
@@ -6925,13 +6925,13 @@ Loading: TPF
 >> HOH = OPC
 >> WAT = OPC
 >> loadAmberParams frcmod.opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
 Reading force field modification type file (frcmod)
 Reading title:
 Parameters for OPC water (JPCL, 2014, 5 (21), pp 3863-3871)
 (UNKNOWN ATOM TYPE: EP)
 >> loadAmberParams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -6971,7 +6971,7 @@ Loading Mol2 file: ./FMN_nhq_geometry_resp_atomnames.mol2
 Reading MOLECULE named FMN
 > 
 > loadamberparams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -6991,41 +6991,41 @@ Loading PDB file: ./open_input.pdb
 Matching PDB residue names to LEaP variables.
 Mapped residue MET, term: Terminal/beginning, seq. number: 0 to: NMET.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 Unknown residue: CO1   number: 269   type: Nonterminal
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 Unknown residue: CO2   number: 272   type: Nonterminal
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 Unknown residue: CO3   number: 304   type: Nonterminal
 Mapped residue LYS, term: Terminal/last, seq. number: 371 to: CLYS.
 Mapped residue MET, term: Terminal/beginning, seq. number: 372 to: NMET.
 Mapped residue ALA, term: Terminal/last, seq. number: 547 to: CALA.
 Mapped residue MET, term: Terminal/beginning, seq. number: 548 to: NMET.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 Unknown residue: CO1   number: 817   type: Nonterminal
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 Unknown residue: CO2   number: 820   type: Nonterminal
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 Unknown residue: CO3   number: 852   type: Nonterminal
 Mapped residue LYS, term: Terminal/last, seq. number: 919 to: CLYS.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 Unknown residue: SF4   number: 920   type: Terminal/beginning
 ..relaxing end constraints to try for a dbase match
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
   -no luck
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 Unknown residue: SF4   number: 921   type: Nonterminal
 Creating new UNIT for residue: CO1 sequence: 270
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue () missing connect0 atom.
 Created a new atom named: N within residue: .R<CO1 270>
 Created a new atom named: CA within residue: .R<CO1 270>
@@ -7038,11 +7038,11 @@ Created a new atom named: HA within residue: .R<CO1 270>
 Created a new atom named: HB2 within residue: .R<CO1 270>
 Created a new atom named: HB3 within residue: .R<CO1 270>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue (default_name) missing connect1 atom.
 Creating new UNIT for residue: CO2 sequence: 273
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue () missing connect0 atom.
 Created a new atom named: N within residue: .R<CO2 273>
 Created a new atom named: CA within residue: .R<CO2 273>
@@ -7055,11 +7055,11 @@ Created a new atom named: HA within residue: .R<CO2 273>
 Created a new atom named: HB2 within residue: .R<CO2 273>
 Created a new atom named: HB3 within residue: .R<CO2 273>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue (default_name) missing connect1 atom.
 Creating new UNIT for residue: CO3 sequence: 305
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue () missing connect0 atom.
 Created a new atom named: N within residue: .R<CO3 305>
 Created a new atom named: CA within residue: .R<CO3 305>
@@ -7072,11 +7072,11 @@ Created a new atom named: HA within residue: .R<CO3 305>
 Created a new atom named: HB2 within residue: .R<CO3 305>
 Created a new atom named: HB3 within residue: .R<CO3 305>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue (default_name) missing connect1 atom.
 Creating new UNIT for residue: CO1 sequence: 818
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue () missing connect0 atom.
 Created a new atom named: N within residue: .R<CO1 818>
 Created a new atom named: CA within residue: .R<CO1 818>
@@ -7089,11 +7089,11 @@ Created a new atom named: HA within residue: .R<CO1 818>
 Created a new atom named: HB2 within residue: .R<CO1 818>
 Created a new atom named: HB3 within residue: .R<CO1 818>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue (default_name) missing connect1 atom.
 Creating new UNIT for residue: CO2 sequence: 821
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue () missing connect0 atom.
 Created a new atom named: N within residue: .R<CO2 821>
 Created a new atom named: CA within residue: .R<CO2 821>
@@ -7106,11 +7106,11 @@ Created a new atom named: HA within residue: .R<CO2 821>
 Created a new atom named: HB2 within residue: .R<CO2 821>
 Created a new atom named: HB3 within residue: .R<CO2 821>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue (default_name) missing connect1 atom.
 Creating new UNIT for residue: CO3 sequence: 853
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue () missing connect0 atom.
 Created a new atom named: N within residue: .R<CO3 853>
 Created a new atom named: CA within residue: .R<CO3 853>
@@ -7123,7 +7123,7 @@ Created a new atom named: HA within residue: .R<CO3 853>
 Created a new atom named: HB2 within residue: .R<CO3 853>
 Created a new atom named: HB3 within residue: .R<CO3 853>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue (default_name) missing connect1 atom.
 Creating new UNIT for residue: SF4 sequence: 921
 Created a new atom named: S1 within residue: .R<SF4 921>
@@ -7162,51 +7162,51 @@ Starting new chain with FMN
 > savepdb mol nhq_open_dry.pdb
 Writing pdb file: nhq_open_dry.pdb
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CALA -> ALA
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 > saveamberparm mol nhq_open_dry.prmtop nhq_open_dry.inpcrd
 Checking Unit.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.639 angstroms between SG and FE2 atoms:
 -------  .R<CO1 270>.A<SG 6> and .R<SF4 921>.A<FE2 6>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.510 angstroms between SG and FE1 atoms:
 -------  .R<CO2 273>.A<SG 6> and .R<SF4 921>.A<FE1 5>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.648 angstroms between SG and FE3 atoms:
 -------  .R<CO3 305>.A<SG 6> and .R<SF4 921>.A<FE3 7>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.640 angstroms between SG and FE2 atoms:
 -------  .R<CO1 818>.A<SG 6> and .R<SF4 922>.A<FE2 6>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.511 angstroms between SG and FE1 atoms:
 -------  .R<CO2 821>.A<SG 6> and .R<SF4 922>.A<FE1 5>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.650 angstroms between SG and FE3 atoms:
 -------  .R<CO3 853>.A<SG 6> and .R<SF4 922>.A<FE3 7>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 The unperturbed charge of the unit (-34.000000) is not zero.
 FATAL:  Atom .R<CO1 270>.A<N 1> does not have a type.
 FATAL:  Atom .R<CO1 270>.A<CA 2> does not have a type.
@@ -7285,7 +7285,7 @@ FATAL:  Atom .R<SF4 922>.A<FE2 6> does not have a type.
 FATAL:  Atom .R<SF4 922>.A<FE3 7> does not have a type.
 FATAL:  Atom .R<SF4 922>.A<FE4 8> does not have a type.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Fatal Error!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Fatal Error!
 Failed to generate parameters
 
 Exiting LEaP: Errors = 1; Warnings = 38; Notes = 0.
@@ -7375,13 +7375,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -7389,7 +7389,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -7419,7 +7419,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -7447,7 +7447,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -7512,8 +7512,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Thu Apr  9 15:30:19 2026
 
@@ -7631,25 +7631,25 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: M1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y2 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: END - ignoring
 > 
 > source leaprc.water.opc
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
 >> #
 >> #  Load OPC water model and ions for OPC + Li/Merz ion parameters
 >> #  (-1 to +4, 12-6 normal usage set)
@@ -7721,7 +7721,7 @@ No mass was defined for non-bond atom type: END - ignoring
 >>     { "EP"   ""    "sp3" }
 >> }
 >> loadOff atomic_ions.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
 Loading: AG
 Loading: AL
 Loading: Ag
@@ -7790,7 +7790,7 @@ Loading: YB2
 Loading: ZN
 Loading: Zr
 >> loadOff solvents.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
 Loading: CHCL3BOX
 Loading: DC4
 Loading: FB3
@@ -7826,13 +7826,13 @@ Loading: TPF
 >> HOH = OPC
 >> WAT = OPC
 >> loadAmberParams frcmod.opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
 Reading force field modification type file (frcmod)
 Reading title:
 Parameters for OPC water (JPCL, 2014, 5 (21), pp 3863-3871)
 (UNKNOWN ATOM TYPE: EP)
 >> loadAmberParams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -7872,7 +7872,7 @@ Loading Mol2 file: ./FMN_nhq_geometry_resp_atomnames.mol2
 Reading MOLECULE named FMN
 > 
 > loadamberparams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -7892,31 +7892,31 @@ Loading PDB file: ./open_input.pdb
 Matching PDB residue names to LEaP variables.
 Mapped residue MET, term: Terminal/beginning, seq. number: 0 to: NMET.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 Unknown residue: CO1   number: 269   type: Nonterminal
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 Unknown residue: CO2   number: 272   type: Nonterminal
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 Unknown residue: CO3   number: 304   type: Nonterminal
 Mapped residue LYS, term: Terminal/last, seq. number: 371 to: CLYS.
 Mapped residue MET, term: Terminal/beginning, seq. number: 372 to: NMET.
 Mapped residue ALA, term: Terminal/last, seq. number: 547 to: CALA.
 Mapped residue MET, term: Terminal/beginning, seq. number: 548 to: NMET.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 Unknown residue: CO1   number: 817   type: Nonterminal
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 Unknown residue: CO2   number: 820   type: Nonterminal
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 Unknown residue: CO3   number: 852   type: Nonterminal
 Mapped residue LYS, term: Terminal/last, seq. number: 919 to: CLYS.
 Creating new UNIT for residue: CO1 sequence: 270
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue () missing connect0 atom.
 Created a new atom named: N within residue: .R<CO1 270>
 Created a new atom named: CA within residue: .R<CO1 270>
@@ -7929,11 +7929,11 @@ Created a new atom named: HA within residue: .R<CO1 270>
 Created a new atom named: HB2 within residue: .R<CO1 270>
 Created a new atom named: HB3 within residue: .R<CO1 270>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue (default_name) missing connect1 atom.
 Creating new UNIT for residue: CO2 sequence: 273
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue () missing connect0 atom.
 Created a new atom named: N within residue: .R<CO2 273>
 Created a new atom named: CA within residue: .R<CO2 273>
@@ -7946,11 +7946,11 @@ Created a new atom named: HA within residue: .R<CO2 273>
 Created a new atom named: HB2 within residue: .R<CO2 273>
 Created a new atom named: HB3 within residue: .R<CO2 273>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue (default_name) missing connect1 atom.
 Creating new UNIT for residue: CO3 sequence: 305
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue () missing connect0 atom.
 Created a new atom named: N within residue: .R<CO3 305>
 Created a new atom named: CA within residue: .R<CO3 305>
@@ -7963,11 +7963,11 @@ Created a new atom named: HA within residue: .R<CO3 305>
 Created a new atom named: HB2 within residue: .R<CO3 305>
 Created a new atom named: HB3 within residue: .R<CO3 305>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue (default_name) missing connect1 atom.
 Creating new UNIT for residue: CO1 sequence: 818
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue () missing connect0 atom.
 Created a new atom named: N within residue: .R<CO1 818>
 Created a new atom named: CA within residue: .R<CO1 818>
@@ -7980,11 +7980,11 @@ Created a new atom named: HA within residue: .R<CO1 818>
 Created a new atom named: HB2 within residue: .R<CO1 818>
 Created a new atom named: HB3 within residue: .R<CO1 818>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue (default_name) missing connect1 atom.
 Creating new UNIT for residue: CO2 sequence: 821
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue () missing connect0 atom.
 Created a new atom named: N within residue: .R<CO2 821>
 Created a new atom named: CA within residue: .R<CO2 821>
@@ -7997,11 +7997,11 @@ Created a new atom named: HA within residue: .R<CO2 821>
 Created a new atom named: HB2 within residue: .R<CO2 821>
 Created a new atom named: HB3 within residue: .R<CO2 821>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue (default_name) missing connect1 atom.
 Creating new UNIT for residue: CO3 sequence: 853
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue () missing connect0 atom.
 Created a new atom named: N within residue: .R<CO3 853>
 Created a new atom named: CA within residue: .R<CO3 853>
@@ -8014,7 +8014,7 @@ Created a new atom named: HA within residue: .R<CO3 853>
 Created a new atom named: HB2 within residue: .R<CO3 853>
 Created a new atom named: HB3 within residue: .R<CO3 853>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 One sided connection. Residue (default_name) missing connect1 atom.
 Starting new chain with FEO
 Starting new chain with FMN
@@ -8035,54 +8035,54 @@ Starting new chain with FMN
 > savepdb mol nhq_open_dry.pdb
 Writing pdb file: nhq_open_dry.pdb
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CALA -> ALA
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 > saveamberparm mol nhq_open_dry.prmtop nhq_open_dry.inpcrd
 Checking Unit.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.639 angstroms between SG and FE2 atoms:
 -------  .R<CO1 270>.A<SG 6> and .R<FEO 921>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.510 angstroms between SG and FE1 atoms:
 -------  .R<CO2 273>.A<SG 6> and .R<FEO 921>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.648 angstroms between SG and FE3 atoms:
 -------  .R<CO3 305>.A<SG 6> and .R<FEO 921>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.640 angstroms between SG and FE2 atoms:
 -------  .R<CO1 818>.A<SG 6> and .R<FEO 922>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.511 angstroms between SG and FE1 atoms:
 -------  .R<CO2 821>.A<SG 6> and .R<FEO 922>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.650 angstroms between SG and FE3 atoms:
 -------  .R<CO3 853>.A<SG 6> and .R<FEO 922>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 The unperturbed charge of the unit (-34.734708) is not integral.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 The unperturbed charge of the unit (-34.734708) is not zero.
 FATAL:  Atom .R<CO1 270>.A<N 1> does not have a type.
 FATAL:  Atom .R<CO1 270>.A<CA 2> does not have a type.
@@ -8145,7 +8145,7 @@ FATAL:  Atom .R<CO3 853>.A<HA 8> does not have a type.
 FATAL:  Atom .R<CO3 853>.A<HB2 9> does not have a type.
 FATAL:  Atom .R<CO3 853>.A<HB3 10> does not have a type.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Fatal Error!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Fatal Error!
 Failed to generate parameters
 
 Exiting LEaP: Errors = 1; Warnings = 36; Notes = 0.
@@ -8235,13 +8235,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -8249,7 +8249,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -8279,7 +8279,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -8307,7 +8307,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -8372,8 +8372,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Thu Apr  9 15:30:41 2026
 
@@ -8491,25 +8491,25 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: M1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y2 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: END - ignoring
 > 
 > source leaprc.water.opc
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.water.opc done
 >> #
 >> #  Load OPC water model and ions for OPC + Li/Merz ion parameters
 >> #  (-1 to +4, 12-6 normal usage set)
@@ -8581,7 +8581,7 @@ No mass was defined for non-bond atom type: END - ignoring
 >>     { "EP"   ""    "sp3" }
 >> }
 >> loadOff atomic_ions.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/atomic_ions.lib
 Loading: AG
 Loading: AL
 Loading: Ag
@@ -8650,7 +8650,7 @@ Loading: YB2
 Loading: ZN
 Loading: Zr
 >> loadOff solvents.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/solvents.lib
 Loading: CHCL3BOX
 Loading: DC4
 Loading: FB3
@@ -8686,13 +8686,13 @@ Loading: TPF
 >> HOH = OPC
 >> WAT = OPC
 >> loadAmberParams frcmod.opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.opc
 Reading force field modification type file (frcmod)
 Reading title:
 Parameters for OPC water (JPCL, 2014, 5 (21), pp 3863-3871)
 (UNKNOWN ATOM TYPE: EP)
 >> loadAmberParams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -8732,7 +8732,7 @@ Loading Mol2 file: ./FMN_nhq_geometry_resp_atomnames.mol2
 Reading MOLECULE named FMN
 > 
 > loadamberparams frcmod.ionslm_126_opc
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ionslm_126_opc
 Reading force field modification type file (frcmod)
 Reading title:
 Li/Merz ion parameters of atomic ions for the OPC water model (12-6 set)
@@ -8774,54 +8774,54 @@ Starting new chain with FMN
 > savepdb mol nhq_open_dry.pdb
 Writing pdb file: nhq_open_dry.pdb
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CALA -> ALA
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 > saveamberparm mol nhq_open_dry.prmtop nhq_open_dry.inpcrd
 Checking Unit.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.639 angstroms between SG and FE2 atoms:
 -------  .R<C1O 270>.A<SG 8> and .R<FEO 921>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.510 angstroms between SG and FE1 atoms:
 -------  .R<C2O 273>.A<SG 8> and .R<FEO 921>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.648 angstroms between SG and FE3 atoms:
 -------  .R<C3O 305>.A<SG 8> and .R<FEO 921>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.640 angstroms between SG and FE2 atoms:
 -------  .R<C1O 818>.A<SG 8> and .R<FEO 922>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.511 angstroms between SG and FE1 atoms:
 -------  .R<C2O 821>.A<SG 8> and .R<FEO 922>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.650 angstroms between SG and FE3 atoms:
 -------  .R<C3O 853>.A<SG 8> and .R<FEO 922>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 The unperturbed charge of the unit (-35.999708) is not zero.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 Ignoring the warnings from Unit Checking.
 
 Building topology.
@@ -8830,99 +8830,99 @@ Building bond parameters.
 Building angle parameters.
 Building proper torsion parameters.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14255 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14254 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14251 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14250 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14263 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14262 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14259 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14258 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 Building improper torsion parameters.
@@ -9052,51 +9052,51 @@ Adding 0 counter ions to "mol" using 1A grid
 Writing pdb file: nhq_open_solv.pdb
    printing CRYST1 record to PDB file with box info
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CALA -> ALA
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting N-terminal residue name to PDB format: NMET -> MET
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
  Converting C-terminal residue name to PDB format: CLYS -> LYS
 > saveamberparm mol nhq_open_solv.prmtop nhq_open_solv.inpcrd
 Checking Unit.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.639 angstroms between SG and FE2 atoms:
 -------  .R<C1O 270>.A<SG 8> and .R<FEO 921>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.510 angstroms between SG and FE1 atoms:
 -------  .R<C2O 273>.A<SG 8> and .R<FEO 921>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.648 angstroms between SG and FE3 atoms:
 -------  .R<C3O 305>.A<SG 8> and .R<FEO 921>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.640 angstroms between SG and FE2 atoms:
 -------  .R<C1O 818>.A<SG 8> and .R<FEO 922>.A<FE2 2>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 5.511 angstroms between SG and FE1 atoms:
 -------  .R<C2O 821>.A<SG 8> and .R<FEO 922>.A<FE1 1>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 There is a bond of 4.650 angstroms between SG and FE3 atoms:
 -------  .R<C3O 853>.A<SG 8> and .R<FEO 922>.A<FE3 3>
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 Ignoring the warnings from Unit Checking.
 
 Building topology.
@@ -9105,99 +9105,99 @@ Building bond parameters.
 Building angle parameters.
 Building proper torsion parameters.
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14255 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14254 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14256 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14254 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14253 14255 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14251 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14250 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14252 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14250 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14249 14251 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14263 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14262 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14264 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14262 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14261 14263 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14259 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14258 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14260 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14258 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Note.
+~/miniforge3/envs/AmberTools25/bin/teLeap: Note.
 1-4: angle 14257 14259 duplicates bond ('triangular' bond) or angle ('square' bond)
 
 Building improper torsion parameters.

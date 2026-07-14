@@ -30,8 +30,8 @@ Initialization/
 1. **Protonation** (`preprocessing/`) — PROPKA assigns histidine protonation
    states; non-standard residues are added separately.
 
-2. **tleap** — builds the solvated AMBER system using ff14SB (protein),
-   TIP3P (water), and custom parameters from `Parameter generation/tleap_files/`.
+2. **tleap** — builds the solvated AMBER system using ff19SB (protein),
+   OPC (water), and custom parameters from `Parameter generation/tleap_files/`.
    The `*_dry.*` files are the gas-phase topology; `*_solv.*` includes the
    periodic water box.
 
@@ -66,5 +66,6 @@ Initialization/
 See the root `README.md` for the full condition table. Each condition folder
 contains three replicates with independent random velocity seeds.
 The `*_renum.txt` files document the mapping from PDB residue numbers to the
-sequential Amber/GROMACS numbering; these are required by the contact-measurement
-scripts in `Analysis/scripts/`.
+sequential Amber/GROMACS numbering, produced during preprocessing (see
+`preprocessing/README.md`) and used when interpreting the interface-contact
+measurements in `Outputs/measure_contacts.py`.

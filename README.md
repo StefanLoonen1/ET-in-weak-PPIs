@@ -51,8 +51,11 @@ ET in weak PPIs/
 └── Analysis/               ← Trajectory analysis and figure generation
     ├── Figure1/            ← Fig. 1 notebook (structure benchmarking, docking filter)
     ├── Figure2/            ← Fig. 2 notebook (force-field parameter stability)
-    ├── Figure3/            ← Fig. 3 notebook (interface contacts, ET coupling)
-    ├── Figure4/            ← Fig. 4 notebook (redox-state effects)
+    ├── Figure3/            ← Fig. 3 notebook (open vs. closed IspG–FldA complex)
+    ├── Figure4/            ← Fig. 4 notebook (pre- vs. post-electron-transfer complex)
+    ├── FigureS3/           ← Fig. S3 notebook (open/closed stability & interface); Table S2
+    ├── FigureS4/           ← Fig. S4 notebook (ET coupling by replicate/cluster size)
+    └── FigureS5/           ← Fig. S5 notebook (pre/post-transfer separation & stability)
 ```
 
 ## Conditions simulated
@@ -71,7 +74,9 @@ Three independent replicates (rep1, rep2, rep3) per condition, ran for 1 microse
 ## Reproducing figures
 
 Each subdirectory contains a README with usage instructions. The Jupyter notebooks
-in `Analysis/Figure*/` reproduce the paper figures.
+in `Analysis/Figure*/` and `Analysis/FigureS*/` reproduce the main-text and
+supplementary figures, respectively (see `Analysis/README.md` for the full
+panel-to-notebook map).
 
 ## Dependencies
 
@@ -82,4 +87,4 @@ in `Analysis/Figure*/` reproduce the paper figures.
 | pyarrow       | Partitioned Parquet cache (large .xvg data)  |
 | matplotlib    | All plotting                                 |
 | numpy / pandas| Numerics and data frames                     |
-| pymol         | PDB sanitisation (optional, for cluster analysis)|
+| pymol2 (PyMOL) | Cα RMSD via CEalign (Fig. 1A model benchmarking); PDB sanitisation for cluster analysis. Install with `conda install -c conda-forge pymol-open-source`. |

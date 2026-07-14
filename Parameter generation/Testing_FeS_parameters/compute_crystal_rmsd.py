@@ -16,7 +16,7 @@ Usage
     python compute_crystal_rmsd.py \\
         --tpr  npt.tpr \\
         --xtc  md_whole_nojump_100.xtc \\
-        --crystal  ../../../../../../IspG/WP0_clean/Structure_generation/Crystal_structures_IspG/2y0f.pdb \\
+        --crystal  references/2y0f.pdb \\
         --cluster-resname FER \\
         --out  data/fes_RMSD_crystal_FER.xvg
 """

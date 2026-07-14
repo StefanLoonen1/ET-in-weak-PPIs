@@ -1,0 +1,4 @@
+1) Insert TER at chain ends and apply correct chain ID's in the pdb using ordering_pdb.py (raw dry clusters)
+2) From these clean_clusters run the script "pdb_psf_batch_v2.py" which uses "pdb_psf.py", make sure to have DRY the .prmtop and .pdb as reference structures
+3) Run the "run_pathways_batch.tcl" script to run the pathways module 
+4) To analyze the decay rates run the "decay_rates.py" script 

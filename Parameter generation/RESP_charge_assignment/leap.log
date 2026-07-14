@@ -84,13 +84,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -98,7 +98,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -128,7 +128,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -156,7 +156,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -221,8 +221,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Thu Apr  9 14:53:25 2026
 
@@ -340,20 +340,20 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: M1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y2 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: END - ignoring
 > 
 > 
@@ -460,13 +460,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -474,7 +474,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -504,7 +504,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -532,7 +532,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -597,8 +597,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Thu Apr  9 14:53:25 2026
 
@@ -716,20 +716,20 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: M1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y2 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: END - ignoring
 > 
 > 
@@ -836,13 +836,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -850,7 +850,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -880,7 +880,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -908,7 +908,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -973,8 +973,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Thu Apr  9 14:53:25 2026
 
@@ -1092,20 +1092,20 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: M1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y2 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: END - ignoring
 > 
 > 
@@ -1212,13 +1212,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -1226,7 +1226,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -1256,7 +1256,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -1284,7 +1284,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -1349,8 +1349,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Thu Apr  9 14:53:26 2026
 
@@ -1468,20 +1468,20 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: M1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y2 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: END - ignoring
 > 
 > 
@@ -1588,13 +1588,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -1602,7 +1602,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -1632,7 +1632,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -1660,7 +1660,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -1725,8 +1725,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Thu Apr  9 14:53:26 2026
 
@@ -1844,20 +1844,20 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: M1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y2 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: END - ignoring
 > 
 > 
@@ -1964,13 +1964,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -1978,7 +1978,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -2008,7 +2008,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -2036,7 +2036,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -2101,8 +2101,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Thu Apr  9 14:53:26 2026
 
@@ -2220,20 +2220,20 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: M1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y2 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: END - ignoring
 > 
 > 
@@ -2340,13 +2340,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -2354,7 +2354,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -2384,7 +2384,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -2412,7 +2412,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -2477,8 +2477,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Thu Apr  9 15:16:10 2026
 
@@ -2596,20 +2596,20 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: M1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y2 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: END - ignoring
 > 
 > 
@@ -2775,13 +2775,13 @@ Log file: ./leap.log
 >> #
 >> set default cmap on
 >> parm19 = loadamberparams parm19.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/parm19.dat
 Reading title:
 PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
 (UNKNOWN ATOM TYPE: Zn)
 (UNKNOWN ATOM TYPE: EP)
 >> frcmod19SB = loadamberparams frcmod.ff19SB
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/frcmod.ff19SB
 Reading force field modification type file (frcmod)
 Reading title:
 ff19SB AA-specific backbone CMAPs for protein 07/25/2019
@@ -2789,7 +2789,7 @@ ff19SB AA-specific backbone CMAPs for protein 07/25/2019
 >> #	Load main chain and terminating amino acid libraries
 >> #
 >> loadOff amino19.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/amino19.lib
 Loading: ALA
 Loading: ARG
 Loading: ASH
@@ -2819,7 +2819,7 @@ Loading: TRP
 Loading: TYR
 Loading: VAL
 >> loadOff aminoct12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminoct12.lib
 Loading: CALA
 Loading: CARG
 Loading: CASN
@@ -2847,7 +2847,7 @@ Loading: CVAL
 Loading: NHE
 Loading: NME
 >> loadOff aminont12.lib
-Loading library: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
+Loading library: ~/miniforge3/envs/AmberTools25/dat/leap/lib/aminont12.lib
 Loading: ACE
 Loading: NALA
 Loading: NARG
@@ -2912,8 +2912,8 @@ Loading: NVAL
 >> CHIS = CHIE
 > 
 > source leaprc.gaff2
------ Source: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
------ Source of /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
+----- Source: ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2
+----- Source of ~/miniforge3/envs/AmberTools25/dat/leap/cmd/leaprc.gaff2 done
 >> logFile leap.log
 log started: Thu Apr  9 15:24:40 2026
 
@@ -3031,20 +3031,20 @@ Log file: ./leap.log
 >> #	Load the general force field parameter set.
 >> #
 >> gaff = loadamberparams gaff2.dat
-Loading parameters: /home/stefan_loonen/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
+Loading parameters: ~/miniforge3/envs/AmberTools25/dat/leap/parm/gaff2.dat
 Reading title:
 AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: M1 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: Y2 - ignoring
 
-/home/stefan_loonen/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
+~/miniforge3/envs/AmberTools25/bin/teLeap: Warning!
 No mass was defined for non-bond atom type: END - ignoring
 > 
 > 

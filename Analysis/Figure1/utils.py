@@ -84,7 +84,7 @@ def locate_outputs_root() -> Path:
 
 import re
 from pathlib import Path
-from typing import List, Optional
+from typing import Dict, List, Optional, Tuple
 
 import numpy as np
 import pandas as pd
@@ -144,6 +144,147 @@ TOOL_COLORS: dict[str, str] = {
 # Data loading helpers
 # ---------------------------------------------------------------------------
 
+# Subdirectories that hold input data, not predicted models
+_SKIP_DIRS = {"templates", "msas", "dimer_building"}
+
+# Crystal-structure copies placed inside method folders as Modeller/Boltz2 input
+_SKIP_FILENAMES = {
+    "2y0f.pdb", "4g9p.pdb",
+    "2y0f_onechain.pdb", "4g9p_onechain.pdb",
+    "2y0f.cif", "4g9p.cif",
+}
+
+
+def _rmsd_method_name(model_path: Path, root: Path) -> str:
+    """Return the fine-grained method label (matches METHOD_POOL keys) for a model file.
+
+    Boltz2 is split by output folder:
+      output_ecoli/         -> Boltz2_notemplated
+      output_ecoli_2y0f/    -> Boltz2_2y0f
+      output_ecoli_4g9p/    -> Boltz2_4g9p
+
+    Homology modelling is split by run folder:
+      runs/open/...         -> Homology_open
+      runs/closed/...       -> Homology_closed
+
+    Robetta is split by subfolder/filename:
+      *2y0f*                -> Robetta_2y0f
+      *4g9p*                -> Robetta_4g9p
+      otherwise              -> Robetta_notemplated
+    """
+    parts = model_path.relative_to(root).parts
+    top = parts[0]
+
+    if top.lower() == "boltz2" and len(parts) > 1:
+        sub = parts[1].lower()
+        if "2y0f" in sub:
+            return "Boltz2_2y0f"
+        if "4g9p" in sub:
+            return "Boltz2_4g9p"
+        return "Boltz2_notemplated"
+
+    if top.lower() == "homology_modeling_ispg":
+        if "open" in parts:
+            return "Homology_open"
+        if "closed" in parts:
+            return "Homology_closed"
+        return top
+
+    if top.lower() == "robetta":
+        path_str = "/".join(p.lower() for p in parts)
+        if "2y0f" in path_str:
+            return "Robetta_2y0f"
+        if "4g9p" in path_str:
+            return "Robetta_4g9p"
+        return "Robetta_notemplated"
+
+    return top
+
+
+def _repo_relative(p: Path) -> str:
+    """Return *p* as a POSIX-style path relative to the repo root, for display/storage.
+
+    Falls back to the bare filename if *p* isn't under the repo root (e.g. a
+    different drive), so absolute, machine-specific paths never end up in
+    printed messages or cached CSVs.
+    """
+    repo_root = Path(__file__).resolve().parents[2]
+    try:
+        return p.resolve().relative_to(repo_root).as_posix()
+    except ValueError:
+        return p.name
+
+
+def _find_rmsd_model_files(root: Path, methods: List[str]) -> List[Path]:
+    """Find all PDB/CIF model files under the requested method folders.
+
+    Excludes files in _SKIP_DIRS (AF3 template hits, MSA files, dimer builds)
+    and exact filenames in _SKIP_FILENAMES (crystal-structure input copies).
+    """
+    model_files: List[Path] = []
+    for folder in methods:
+        folder_path = root / folder
+        if not folder_path.exists():
+            print(f"  [WARN] Folder not found, skipping: {_repo_relative(folder_path)}")
+            continue
+        for pattern in ("*.pdb", "*.cif"):
+            for path in sorted(folder_path.rglob(pattern)):
+                if _SKIP_DIRS.intersection(path.parts):
+                    continue
+                if path.name.lower() in _SKIP_FILENAMES:
+                    continue
+                model_files.append(path)
+    return model_files
+
+
+def _cealign_rmsd(ref_pdb: Path, model_pdb: Path, pymol_cmd) -> List[Tuple[float, int, int]]:
+    """Load two structures into PyMOL and return a list of (RMSD, aligned_residues, state).
+
+    PDB files with multiple MODEL records are loaded as multi-state objects; each
+    state is aligned separately so all models in the file are captured. The CE
+    algorithm operates on Cα atoms only ('name CA').
+    """
+    pymol_cmd.delete("all")
+    pymol_cmd.load(str(ref_pdb), "ref")
+    pymol_cmd.load(str(model_pdb), "mobile")
+    n_states = pymol_cmd.count_states("mobile")
+    results = []
+    for state in range(1, n_states + 1):
+        result = pymol_cmd.cealign(
+            "ref and name CA", "mobile and name CA",
+            target_state=1, mobile_state=state,
+        )
+        results.append((float(result["RMSD"]), int(result["alignment_length"]), state))
+    return results
+
+
+def _compare_model_to_reference(
+    model_pdb: Path,
+    root: Path,
+    references: Dict[str, Dict],
+    ref_key: str,
+    pymol_cmd,
+) -> List[dict]:
+    """Run CEalign RMSD for one model against one reference conformation.
+
+    Returns one row per MODEL record in the PDB (multi-state PDBs produce
+    multiple rows; single-model PDBs produce exactly one).
+    """
+    ref_info = references[ref_key]
+    state_results = _cealign_rmsd(ref_info["pdb"], model_pdb, pymol_cmd)
+    rows = []
+    for rmsd, n_aligned, state in state_results:
+        rows.append({
+            "method": _rmsd_method_name(model_pdb, root),
+            "model_path": _repo_relative(model_pdb),
+            "model_state": state,
+            "comparison_conformation": ref_info["conformation"],
+            "n_ca_residues_used": n_aligned,
+            "ca_rmsd_aligned_core": rmsd,
+        })
+    return rows
+
+
 def load_rmsd_data(
     structure_root: Path,
     methods: List[str],
@@ -151,18 +292,61 @@ def load_rmsd_data(
     ref_open: Path,
     ref_closed: Path,
 ) -> pd.DataFrame:
-    """Load Cα RMSD results from cache CSV, or compute and cache them."""
+    """Load Cα RMSD results from cache CSV, or compute them via PyMOL CEalign.
+
+    Every predicted monomer model found recursively under each of `methods`'
+    folders in `structure_root` is compared against BOTH crystal references
+    (ref_open = 2Y0F, ref_closed = 4G9P) using PyMOL's cealign command, matching
+    the methodology described in the manuscript (CE-align, PyMOL 3, Cα atoms).
+
+    Requires the `pymol2` package (PyMOL's Python API), e.g.:
+        conda install -c conda-forge pymol-open-source
+    """
     rmsd_cache = out_dir / "rmsd" / "rmsd_results.csv"
     if rmsd_cache.exists():
         return pd.read_csv(rmsd_cache)
 
-    # rmsd_structure_comparison.py is not part of this repo (ET in weak PPIs) —
-    # RMSD results must be supplied via the cache CSV above.
-    raise FileNotFoundError(
-        f"RMSD cache not found: {rmsd_cache}\n"
-        f"This repo does not include the rmsd_structure_comparison script; "
-        f"generate {rmsd_cache} separately and place it there."
-    )
+    try:
+        import pymol2
+    except ImportError as exc:
+        raise ImportError(
+            "pymol2 is required to compute Cα RMSD via PyMOL CEalign and is not "
+            "installed in this environment. Install it (e.g. `conda install -c "
+            f"conda-forge pymol-open-source`) or supply a pre-computed cache at "
+            f"{_repo_relative(rmsd_cache)}."
+        ) from exc
+
+    references = {
+        "open":   {"pdb": ref_open,   "conformation": "open"},
+        "closed": {"pdb": ref_closed, "conformation": "closed"},
+    }
+    model_files = _find_rmsd_model_files(structure_root, methods)
+    if not model_files:
+        raise FileNotFoundError(
+            f"No model .pdb/.cif files found under {_repo_relative(structure_root)} "
+            f"for methods {methods}."
+        )
+
+    results: List[dict] = []
+    failed: List[dict] = []
+    with pymol2.PyMOL() as p:
+        for model_pdb in model_files:
+            try:
+                for ref_key in ("open", "closed"):
+                    results.extend(_compare_model_to_reference(
+                        model_pdb, structure_root, references, ref_key, p.cmd))
+                print(f"  [OK] {_repo_relative(model_pdb)}")
+            except Exception as exc:
+                failed.append({"model_path": _repo_relative(model_pdb), "error": str(exc)})
+                print(f"  [FAIL] {_repo_relative(model_pdb)}: {exc}")
+
+    df = pd.DataFrame(results)
+    rmsd_cache.parent.mkdir(parents=True, exist_ok=True)
+    if not df.empty:
+        df.to_csv(rmsd_cache, index=False)
+    if failed:
+        pd.DataFrame(failed).to_csv(rmsd_cache.parent / "failed_models.csv", index=False)
+    return df
 
 
 def _basename_noext(x: str) -> str:

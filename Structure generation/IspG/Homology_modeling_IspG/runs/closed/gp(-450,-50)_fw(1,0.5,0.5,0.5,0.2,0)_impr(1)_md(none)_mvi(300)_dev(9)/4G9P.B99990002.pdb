@@ -2,8 +2,8 @@ EXPDTA    THEORETICAL MODEL, MODELLER 10.8 2026/01/02 11:42:11
 REMARK   6 MODELLER OBJECTIVE FUNCTION:      3234.5459
 REMARK   6 MODELLER BEST TEMPLATE % SEQ ID:  37.634
 REMARK   6 SEQUENCE: 4G9P
-REMARK   6 ALIGNMENT: /mnt/c/Users/Stefan Loonen/OneDrive - Delft University of Technology/Desktop/PhD/Projects/fes-cluster-enzymes/IspG/WP0/Structure_generation_IspG_FldA/Homology_modeling/runs/closed/base_alignment.refined.pir
-REMARK   6 SCRIPT: /mnt/c/Users/Stefan Loonen/OneDrive - Delft University of Technology/Desktop/PhD/Projects/fes-cluster-enzymes/IspG/WP0/Structure_generation_IspG_FldA/Homology_modeling/modeller_gridsearch/cli.py
+REMARK   6 ALIGNMENT: base_alignment.refined.pir
+REMARK   6 SCRIPT: cli.py
 REMARK   6 DOPE score: -33758.98828
 REMARK   6 TEMPLATE: 4g9p 2:A - 406:A MODELS 4:A - 372:A AT 37.6%
 ATOM      1  N   MET A   1       5.147  16.137  68.721  1.00130.14           N

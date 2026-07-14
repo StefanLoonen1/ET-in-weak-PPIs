@@ -24,11 +24,12 @@ Structure generation/
 │   │   ├── runs/open/              Best open-state models
 │   │   ├── runs/closed/            Best closed-state models
 │   │   └── results.csv             Grid search DOPE scores and RMSD statistics
-│   ├── AlphaFold3/                 AF3 monomer predictions (5 models, open state)
-│   ├── Boltz2/                     Boltz-2 IspG–FldA cofolding predictions
-│   │   └── <run>/                  MSA, predicted structures, PAE/PDE matrices
-│   ├── Chai1/                      ChAI-1 cofolding predictions
-│   └── Robetta/                    Robetta RF2 cofolding predictions
+│   ├── AlphaFold3/                 AF3 monomer predictions (5 models, notemplated)
+│   ├── Boltz2/                     Boltz-2 IspG monomer predictions (notemplated,
+│   │   └── <run>/                  2Y0F-templated, 4G9P-templated); MSA, PAE/PDE matrices
+│   ├── Chai1/                      Chai-1 IspG monomer predictions (5 models, notemplated)
+│   └── Robetta/                    Robetta RF2 IspG monomer predictions (notemplated,
+│                                    2Y0F-templated, 4G9P-templated)
 │
 └── Dimer_building/                 IspG homodimer constructs
     ├── 2y0f.pdb / 4g9p.pdb         Template crystal structures (one chain extracted)
@@ -45,9 +46,13 @@ Structure generation/
    parameters. Single-chain models are then dimerized using the crystal dimer
    symmetry (`symexp` in PyMOL on 4g9p).
 
-3. **Cofolding** (Boltz-2, Chai-1, Robetta, AF3) predicts the full IspG–FldA
-   complex. Models are filtered in `Docking/` by conformation and ET distance
-   before use.
+3. **Cofolding-based docking** (Boltz-2, Chai-1 only — see Methods 4.1) predicts
+   the full IspG–FldA complex directly, as an alternative to rigid-body docking.
+   These complex-prediction runs are separate from the monomer-only Boltz-2/
+   Chai-1/AF3/Robetta predictions listed above (which are used only for the
+   Fig. 1A RMSD benchmarking). Cofolded and rigid-body-docked poses alike are
+   filtered in `Docking/` by conformation and inter-cofactor distance before
+   HADDOCK3 scoring.
 
 4. **Dimer building** assembles the best homology-modeled monomer into a dimer
    by aligning to the crystal dimer geometry.

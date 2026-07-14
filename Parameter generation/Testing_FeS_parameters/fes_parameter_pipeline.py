@@ -1,32 +1,28 @@
 #!/usr/bin/env python3
 """
-Measure FeS-site bond lengths and RMSD for the S1_UB3LYP and S2_UB3LYP runs.
+Measure FeS-site bond lengths and RMSD for the FEO and FER validation runs.
 
 Outputs:
 - per-frame bond-length CSV
 - per-frame RMSD CSV
 - summary CSVs
-- publication-style plots in a layout similar to WP0 Analysis/Outputs
+- publication-style plots
 
 The script expects GROMACS-style coordinate units (nm, ps) and converts them to
 angstrom and ns for reporting.
 
-Example:
+Example (see run_fes_parameter_pipeline.sh for the invocation actually used):
   python fes_parameter_pipeline.py
 
-  python fes_parameter_pipeline.py ^
-    --s1-dir IspG/WP0/Parameter_generation/Testing_FeS_parameters/S1_UB3LYP ^
-    --s2-dir IspG/WP0/Parameter_generation/Testing_FeS_parameters/S2_UB3LYP ^
-    --outdir IspG/WP0/Parameter_generation/Testing_FeS_parameters/fes_parameter_analysis ^
+  python fes_parameter_pipeline.py \\
+    --run FEO=Parameter generation/Testing_FeS_parameters/FEO \\
+    --run FER=Parameter generation/Testing_FeS_parameters/FER \\
+    --outdir Parameter generation/Testing_FeS_parameters/fes_parameter_analysis \\
+    --cluster-reference-dir Parameter generation/Testing_FeS_parameters/references \\
     --stride 10
 """
 
 from __future__ import annotations
-
-import sys as _sys, pathlib as _pathlib
-_sys.path.insert(0, str(_pathlib.Path(__file__).parents[4]))
-from IspG.WP0_clean.Analysis.scripts.shared.constants import OKABE_ITO
-from IspG.WP0_clean.Analysis.scripts.shared.plot_utils import set_pub_style
 
 import argparse
 import csv
@@ -49,9 +45,50 @@ except ImportError:  # pragma: no cover - handled at runtime
     mda = None
 
 
+OKABE_ITO = {
+    "black":          "#000000",
+    "orange":         "#E69F00",
+    "sky":            "#56B4E9",
+    "bluish_green":   "#009E73",
+    "yellow":         "#F0E442",
+    "blue":           "#0072B2",
+    "vermillion":     "#D55E00",
+    "reddish_purple": "#CC79A7",
+}
+
+
+def set_pub_style(font_size: float = 8.0, line_width: float = 0.8, tick_size: float = 3.5) -> None:
+    """Apply a minimal, publication-ready matplotlib rcParams style."""
+    plt.rcParams.update({
+        "font.family":        "sans-serif",
+        "font.sans-serif":    ["Helvetica", "Arial", "DejaVu Sans"],
+        "font.size":          font_size,
+        "axes.labelsize":     font_size,
+        "axes.titlesize":     font_size,
+        "xtick.labelsize":    font_size - 1,
+        "ytick.labelsize":    font_size - 1,
+        "legend.fontsize":    font_size - 1,
+        "axes.linewidth":     line_width,
+        "lines.linewidth":    line_width,
+        "xtick.major.width":  line_width,
+        "ytick.major.width":  line_width,
+        "xtick.major.size":   tick_size,
+        "ytick.major.size":   tick_size,
+        "xtick.direction":    "out",
+        "ytick.direction":    "out",
+        "axes.spines.top":    False,
+        "axes.spines.right":  False,
+        "figure.dpi":         300,
+        "savefig.dpi":        300,
+        "savefig.bbox":       "tight",
+        "pdf.fonttype":       42,
+        "ps.fonttype":        42,
+    })
+
+
 PS_TO_NS = 1.0 / 1000.0
 
-DEFAULT_STATE_ORDER = ["S1_UB3LYP", "S2_UB3LYP"]
+DEFAULT_STATE_ORDER = ["FEO", "FER"]
 RESIDUE_ORDER = ["CM1", "CM2", "CM3"]
 STATE_ORDER = list(DEFAULT_STATE_ORDER)
 DEFAULT_CLUSTER_REFERENCE_KEYS = ("2y0f", "4g9p")
@@ -1858,7 +1895,7 @@ def parse_run_arg(item: str) -> tuple[str, Path]:
 
 
 def parse_args() -> argparse.Namespace:
-    base_dir = Path("IspG/WP0_clean/Parameter_generation/Testing_FeS_parameters")
+    base_dir = Path(__file__).resolve().parent
     parser = argparse.ArgumentParser(
         description="Measure CM1/CM2/CM3-SF4 bond lengths and overall RMSD for the FeS test runs."
     )
@@ -1868,8 +1905,8 @@ def parse_args() -> argparse.Namespace:
         default=None,
         help="Named run in the form STATE=PATH. Can be supplied multiple times.",
     )
-    parser.add_argument("--s1-dir", type=Path, default=base_dir / "S1_UB3LYP")
-    parser.add_argument("--s2-dir", type=Path, default=base_dir / "S2_UB3LYP")
+    parser.add_argument("--s1-dir", type=Path, default=base_dir / "FEO")
+    parser.add_argument("--s2-dir", type=Path, default=base_dir / "FER")
     parser.add_argument("--outdir", type=Path, default=base_dir / "fes_parameter_analysis")
     parser.add_argument("--gro-name", type=str, default="npt.gro", help="Topology/coordinate file name in each run dir")
     parser.add_argument("--xtc-name", type=str, default="md_whole_nojump_100.xtc", help="Trajectory file name in each run dir")
@@ -1890,7 +1927,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--cluster-reference-dir",
         type=Path,
-        default=Path("IspG/WP0_clean/Structure_generation/Homology_modeling_IspG"),
+        default=base_dir / "references",
         help="Primary directory containing the SF4 reference PDBs; onechain references are preferred and crystal structures are used as fallback",
     )
     parser.add_argument("--format", nargs="+", default=["png", "pdf"], choices=["png", "pdf", "svg"])
@@ -1918,8 +1955,8 @@ def main() -> None:
             run_specs.append(RunSpec(state=state, gro=run_dir / args.gro_name, xtc=run_dir / args.xtc_name))
     else:
         run_specs = [
-            RunSpec(state="S1_UB3LYP", gro=args.s1_dir / args.gro_name, xtc=args.s1_dir / args.xtc_name),
-            RunSpec(state="S2_UB3LYP", gro=args.s2_dir / args.gro_name, xtc=args.s2_dir / args.xtc_name),
+            RunSpec(state="FEO", gro=args.s1_dir / args.gro_name, xtc=args.s1_dir / args.xtc_name),
+            RunSpec(state="FER", gro=args.s2_dir / args.gro_name, xtc=args.s2_dir / args.xtc_name),
         ]
 
     global STATE_ORDER
@@ -1927,7 +1964,8 @@ def main() -> None:
     validate_inputs(run_specs)
     if not args.cluster_reference_dir.exists():
         raise SystemExit(f"Missing cluster reference directory: {args.cluster_reference_dir}")
-    fallback_reference_dir = Path("IspG/WP0_clean/Structure_generation/Crystal_structures_IspG")
+    repo_root = Path(__file__).resolve().parents[2]
+    fallback_reference_dir = repo_root / "Structure generation" / "IspG" / "Crystal_structures_IspG"
     cluster_reference_dirs = [args.cluster_reference_dir]
     if fallback_reference_dir != args.cluster_reference_dir and fallback_reference_dir.exists():
         cluster_reference_dirs.append(fallback_reference_dir)

@@ -21,9 +21,11 @@ step described in `../README.md`.
 
 ## Protonation
 
-Histidine protonation states were assigned with PROPKA at pH 7.0. The output
-`.pqr` file was used to identify HIE/HID/HIP assignments, which were then applied
-manually to the input PDB before passing it to `tleap`.
+Titratable-residue protonation states were assigned at pH 7.0 with PDB2PQR
+(AmberTools25), which uses PROPKA internally for the titration-state
+calculation. The output `.pqr` file was used to identify HIE/HID/HIP
+assignments, which were then applied manually to the input PDB before passing
+it to `tleap`.
 
 ## Amber → GROMACS conversion
 
@@ -41,5 +43,6 @@ Requires ParmEd (`conda install -c conda-forge parmed`).
 
 The `*_renum.txt` files map the original PDB residue numbers (which may be
 non-sequential due to gaps or insertions) to the sequential Amber/GROMACS
-numbering. These tables are required by `Analysis/scripts/` contact-measurement
-scripts to correctly select residues by number.
+numbering. These tables are used when interpreting output from the
+interface-contact measurement script (`Outputs/measure_contacts.py`) to
+correctly select residues by number.

@@ -4,13 +4,48 @@ Parse the FMN–fe4 distance CSV, plot distances, and export
 the model IDs that fall below a threshold.
 """
 
-import sys as _sys, pathlib as _pathlib
-_sys.path.insert(0, str(_pathlib.Path(__file__).parents[1]))
-from IspG.WP0_clean.Analysis.scripts.shared.constants import OKABE_ITO
-from IspG.WP0_clean.Analysis.scripts.shared.plot_utils import set_pub_style
-
 import pandas as pd
 import matplotlib.pyplot as plt
+
+OKABE_ITO = {
+    "black":          "#000000",
+    "orange":         "#E69F00",
+    "sky":            "#56B4E9",
+    "bluish_green":   "#009E73",
+    "yellow":         "#F0E442",
+    "blue":           "#0072B2",
+    "vermillion":     "#D55E00",
+    "reddish_purple": "#CC79A7",
+}
+
+
+def set_pub_style(font_size: float = 8.0, line_width: float = 0.8, tick_size: float = 3.5) -> None:
+    """Apply a minimal, publication-ready matplotlib rcParams style."""
+    plt.rcParams.update({
+        "font.family":        "sans-serif",
+        "font.sans-serif":    ["Helvetica", "Arial", "DejaVu Sans"],
+        "font.size":          font_size,
+        "axes.labelsize":     font_size,
+        "axes.titlesize":     font_size,
+        "xtick.labelsize":    font_size - 1,
+        "ytick.labelsize":    font_size - 1,
+        "legend.fontsize":    font_size - 1,
+        "axes.linewidth":     line_width,
+        "lines.linewidth":    line_width,
+        "xtick.major.width":  line_width,
+        "ytick.major.width":  line_width,
+        "xtick.major.size":   tick_size,
+        "ytick.major.size":   tick_size,
+        "xtick.direction":    "out",
+        "ytick.direction":    "out",
+        "axes.spines.top":    False,
+        "axes.spines.right":  False,
+        "figure.dpi":         300,
+        "savefig.dpi":        300,
+        "savefig.bbox":       "tight",
+        "pdf.fonttype":       42,
+        "ps.fonttype":        42,
+    })
 
 
 def plot_and_export(csv_file, threshold=20.0, output_csv="models_below_threshold_open.csv"):

@@ -41,6 +41,35 @@ competent starting structures for MD simulation.
 | `docking_filter.csv` | Master filtered results with HADDOCK3 scores |
 | `summary_*.csv` | Per-method summary statistics |
 
+## Cofolding predictions (`cofolding/`)
+
+The actual IspG–FldA complex predictions from the cofolding methods (Boltz-2,
+Chai-1, AF3 — as opposed to the monomer-only predictions in
+`Structure generation/IspG/` used for Fig. 1A) are kept here:
+
+```
+cofolding/
+├── Boltz2/
+│   ├── dock_IspG_FldA.yaml        Boltz-2 input config
+│   ├── summary.csv                HADDOCK3 scores per model
+│   ├── filter_models.py / haddock_scoring.py
+│   └── predictions/               5 predicted complexes (.pdb) + confidence (.json)
+├── Chai1/
+│   ├── pred.rank_0-4.cif          5 predicted complexes
+│   └── filter_models.py / haddock_scoring.py / cif_pdb_v2.py
+└── AF3/
+    ├── fold_ispg_flda_model_0-4.cif  5 predicted complexes
+    ├── haddock_scoring.py
+    └── haddock3_AF3_results.csv      HADDOCK3 scores per model
+```
+
+Only the predicted structures, scoring scripts, and final HADDOCK3 score
+tables are kept here. The much larger intermediate data behind them (full
+HADDOCK3 run directories, PAE/PDE confidence matrices, and the raw
+ZDOCK/HDOCK rigid-body docking pose ensembles) is not included in this
+repository due to size (~1.7 GB) and is archived at 4TU (see the root
+`README.md` / manuscript Code and data availability).
+
 ## Usage
 
 ```bash
@@ -58,8 +87,10 @@ python get_principal_axes.py model_1.pdb --out axes_model_1.csv
 
 ## Notes
 
-- HDOCK and ZDOCK docking were performed online; raw output PDBs are stored
-  in subdirectories per method/state.
+- HDOCK and ZDOCK docking were performed online. The raw pose ensembles
+  (100 HDOCK / 10 ZDOCK poses per conformation) are not included in this
+  repository due to size — see 4TU archive.
 - Cofolding methods (Boltz-2, Chai-1, AF3) are included for comparison but were
-  excluded after the conformation filter.
+  excluded after the conformation filter; their predicted complexes are kept
+  in `cofolding/` (see above).
 - HADDOCK3 scoring was performed externally; scores are in `docking_filter.csv`.
