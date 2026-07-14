@@ -87,4 +87,4 @@ panel-to-notebook map).
 | pyarrow       | Partitioned Parquet cache (large .xvg data)  |
 | matplotlib    | All plotting                                 |
 | numpy / pandas| Numerics and data frames                     |
-| pymol2 (PyMOL) | Cα RMSD via CEalign (Fig. 1A model benchmarking); PDB sanitisation for cluster analysis. Install with `conda install -c conda-forge pymol-open-source`. |
+| PyMOL | Cα RMSD via CEalign (Fig. 1A model benchmarking); PDB sanitisation for cluster analysis |
