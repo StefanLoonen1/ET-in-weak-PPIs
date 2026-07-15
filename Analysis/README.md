@@ -63,5 +63,5 @@ Each notebook resolves its own data paths relative to the repository root
 (via `locate_outputs_root()` / `Path(__file__).resolve().parents[2]` in its
 `utils.py`), so they can be run directly from a `jupyter lab`/`jupyter
 notebook` session with no extra configuration. See the root `README.md`
-for the required Python packages (MDAnalysis, pandas, matplotlib, pymol2,
+for the required Python packages (MDAnalysis, pandas, matplotlib, pymol,
 etc.).

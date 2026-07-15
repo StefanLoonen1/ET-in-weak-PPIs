@@ -281,11 +281,20 @@ def fit_zinb_moment(x: np.ndarray) -> Tuple[float, float, float]:
 
 
 def nb_pmf(mu: float, k: float, xs: np.ndarray) -> np.ndarray:
-    p   = k / (k + mu)
-    out = np.zeros(len(xs), dtype=float)
+    p       = k / (k + mu)
+    log_p   = math.log(p) if p > 0.0 else float("-inf")
+    log_1mp = math.log1p(-p) if p < 1.0 else float("-inf")
+    out     = np.zeros(len(xs), dtype=float)
     for i, x_val in enumerate(xs.astype(int)):
-        logc   = math.lgamma(x_val + k) - math.lgamma(k) - math.lgamma(x_val + 1)
-        out[i] = math.exp(logc) * ((1.0 - p) ** x_val) * (p ** k)
+        if x_val == 0:
+            logpmf = k * log_p
+        elif log_1mp == float("-inf"):
+            continue  # pmf is 0 here
+        else:
+            logpmf = (math.lgamma(x_val + k) - math.lgamma(k) - math.lgamma(x_val + 1)
+                       + x_val * log_1mp + k * log_p)
+        if logpmf > -745.0:  # exp underflows to 0 below this anyway
+            out[i] = math.exp(logpmf)
     return out
 
 
@@ -755,6 +764,36 @@ def load_medioid_data(medioid_root: Path, cond_states: Sequence[str],
             df["cond_state"] = cs
             frames.append(df)
     return pd.concat(frames, ignore_index=True) if frames else pd.DataFrame()
+
+
+def load_cluster_sizes(outputs_root: Path, condition: str, replicate: str) -> Dict[int, int]:
+    """
+    Parse a gmx cluster `cluster.log` into {cluster_id: cluster_size}.
+
+    Reads <outputs_root>/<condition>/<replicate>/data/cluster.log and pulls the
+    cluster id ("cl.") and member count ("#st") off each cluster header row,
+    e.g. "  1 | 3668  0.343 | 344520 .287 | 224640 224730 ...".
+    """
+    log_path = outputs_root / condition / replicate / "data" / "cluster.log"
+    sizes: Dict[int, int] = {}
+    if not log_path.exists():
+        return sizes
+    with log_path.open("r", encoding="utf-8", errors="ignore") as fh:
+        for line in fh:
+            parts = line.split("|")
+            if len(parts) < 2:
+                continue
+            cl_str = parts[0].strip()
+            if not cl_str.isdigit():
+                continue
+            nst_tokens = parts[1].split()
+            if not nst_tokens:
+                continue
+            try:
+                sizes[int(cl_str)] = int(nst_tokens[0])
+            except ValueError:
+                continue
+    return sizes
 
 
 def _pdb_coords(pdb_path: Path, resname: str, chain: Optional[str] = None) -> np.ndarray:

@@ -281,11 +281,20 @@ def fit_zinb_moment(x: np.ndarray) -> Tuple[float, float, float]:
 
 
 def nb_pmf(mu: float, k: float, xs: np.ndarray) -> np.ndarray:
-    p   = k / (k + mu)
-    out = np.zeros(len(xs), dtype=float)
+    p       = k / (k + mu)
+    log_p   = math.log(p) if p > 0.0 else float("-inf")
+    log_1mp = math.log1p(-p) if p < 1.0 else float("-inf")
+    out     = np.zeros(len(xs), dtype=float)
     for i, x_val in enumerate(xs.astype(int)):
-        logc   = math.lgamma(x_val + k) - math.lgamma(k) - math.lgamma(x_val + 1)
-        out[i] = math.exp(logc) * ((1.0 - p) ** x_val) * (p ** k)
+        if x_val == 0:
+            logpmf = k * log_p
+        elif log_1mp == float("-inf"):
+            continue  # pmf is 0 here
+        else:
+            logpmf = (math.lgamma(x_val + k) - math.lgamma(k) - math.lgamma(x_val + 1)
+                       + x_val * log_1mp + k * log_p)
+        if logpmf > -745.0:  # exp underflows to 0 below this anyway
+            out[i] = math.exp(logpmf)
     return out
 
 
