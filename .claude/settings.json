@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(D=\"/mnt/d/PhD/WP0/4TU\" *)",
-      "Read(//mnt/d/PhD/WP0/4TU/**)"
-    ]
-  }
-}
