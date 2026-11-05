@@ -30,15 +30,20 @@ competent starting structures for MD simulation.
 
 ## Data files
 
+All `fmn_fe4_mindist_*` tables give the minimum distance between any FMN heavy atom and the cluster atom FE4, the
+inter-cofactor distance used in the paper's 20 Å filter.
+
 | File | Contents |
 |------|---------|
-| `fmn_fe4_mindist_HDOCK_open.csv` | FMN–[4Fe–4S] distances for HDOCK open-state models |
-| `fmn_fe4_mindist_HDOCK_closed.csv` | FMN–[4Fe–4S] distances for HDOCK closed-state models |
-| `N5_fe4_mindist_ZDOCK_open.csv` | N5–[4Fe–4S] distances for ZDOCK open-state models |
-| `N5_fe4_mindist_ZDOCK_closed.csv` | N5–[4Fe–4S] distances for ZDOCK closed-state models |
-| `fmn_fe4_mindist_Boltz2.csv` | Distances for Boltz-2 cofolding predictions |
-| `N5_FE4_mindist_Chai1.csv` | Distances for Chai-1 cofolding predictions |
-| `docking_filter.csv` | Master filtered results with HADDOCK3 scores |
+| `fmn_fe4_mindist_HDOCK_open.csv` | FMN–FE4 distances for HDOCK open-state models |
+| `fmn_fe4_mindist_HDOCK_closed.csv` | FMN–FE4 distances for HDOCK closed-state models |
+| `fmn_fe4_mindist_ZDOCK_open.csv` | FMN–FE4 distances for ZDOCK open-state models |
+| `fmn_fe4_mindist_ZDOCK_closed.csv` | FMN–FE4 distances for ZDOCK closed-state models |
+| `fmn_fe4_mindist_Boltz2.csv` | FMN–FE4 distances for Boltz-2 cofolding predictions (`cofold_fmn_fe4_mindist.py`) |
+| `fmn_fe4_mindist_Chai1.csv` | FMN–FE4 distances for Chai-1 cofolding predictions (`cofold_fmn_fe4_mindist.py`) |
+| `N5_*_mindist_*.csv` | Earlier tables measured from FMN atom N5 only (ZDOCK, Boltz-2, Chai-1); kept for reference, not used |
+| `docking_filter.csv` | Master filtered results with HADDOCK3 scores (all-atom FMN–FE4 distances) |
+| `ZDOCK_scoring/haddock_scoring.py` | HADDOCK3 emscoring of the ZDOCK poses (same emscoring weights as the other methods) |
 | `summary_*.csv` | Per-method summary statistics |
 
 ## Cofolding predictions (`cofolding/`)

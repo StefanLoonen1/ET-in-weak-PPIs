@@ -1,6 +1,6 @@
 model,min_dist_FMN_fe4_Angstrom,closest_fe4_chain,closest_fe4_resid,closest_fe4_resname
-dock_IspG_FldA_model_0.pdb,15.208676806793093,F,1,LIG
-dock_IspG_FldA_model_1.pdb,16.160380639817802,E,1,LIG
-dock_IspG_FldA_model_2.pdb,15.719940588841794,F,1,LIG
-dock_IspG_FldA_model_3.pdb,15.515734708437193,F,1,LIG
-dock_IspG_FldA_model_4.pdb,17.065486610488954,F,1,LIG
+dock_IspG_FldA_model_0.pdb,11.53697508014991,F,1,LIG
+dock_IspG_FldA_model_1.pdb,11.995919222802394,E,1,LIG
+dock_IspG_FldA_model_2.pdb,11.921874139580572,F,1,LIG
+dock_IspG_FldA_model_3.pdb,11.063673259817465,F,1,LIG
+dock_IspG_FldA_model_4.pdb,12.285190230517392,F,1,LIG

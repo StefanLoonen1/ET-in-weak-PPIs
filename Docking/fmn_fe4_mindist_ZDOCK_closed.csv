@@ -1,0 +1,11 @@
+model,min_dist_FMN_fe4_Angstrom,closest_fe4_chain,closest_fe4_resid,closest_fe4_resname
+model_1.pdb,25.084779685911514,C,746,SF4
+model_10.pdb,20.750988906281673,E,747,SF4
+model_2.pdb,26.16726614236533,E,747,SF4
+model_3.pdb,24.742337909162895,E,747,SF4
+model_4.pdb,24.325775668670406,C,746,SF4
+model_5.pdb,29.67963489013067,E,747,SF4
+model_6.pdb,24.616846979798705,C,746,SF4
+model_7.pdb,24.42549390091569,C,746,SF4
+model_8.pdb,25.231139742746834,E,747,SF4
+model_9.pdb,21.98904632040537,E,747,SF4
