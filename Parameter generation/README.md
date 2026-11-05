@@ -19,7 +19,8 @@ Parameter generation/
 ├── 4Fe_4S_oneplus/             [4Fe–4S]+ (reduced, +1) cluster parameters
 │   ├── *.com / *.log           Gaussian ESP generation (MK rerun)
 │   ├── *.mol2                  Cluster and coordinating cysteine definitions
-│   └── *.frcmod                AMBER force field modifications
+│   ├── *.frcmod                AMBER force field modifications
+│   └── refitted_charges/       +1 charges refitted in the optimized BS state (see notes below)
 │
 ├── 4Fe_4S_twoplus/             [4Fe–4S]2+ (oxidised, +2) cluster parameters
 │   └── (same structure as oneplus)
@@ -69,6 +70,19 @@ bonded-parameter derivation. Parameters validated against crystal structures
 ### MEcPP
 Geometry optimised at B3LYP/6-31G*. RESP charges from HF/6-31G* MK ESP.
 Atom names in the output mol2 adapted to match the PDB.
+
+## Notes on the [4Fe–4S] parameters
+
+- **+1 charges.** The Merz–Kollman single point used to fit the +1 RESP charges converged to a broken-symmetry
+  solution 15.3 kcal/mol above the optimized state. Charges refitted in the optimized state are in
+  `4Fe_4S_oneplus/refitted_charges/` (see its README). They change the FldA–IspG MM/GBSA binding free energy of the
+  post-transfer trajectories by −0.3 kcal/mol. The production simulations used the original charges in `tleap_files/`.
+- **Unique iron.** The iron without a cysteine ligand (FE4) is treated as unligated. In the substrate-bound crystal
+  structure 4G9P, MEcPP coordinates this iron (1.97 Å); this bond is not represented in the parameters.
+- **Atom naming.** FE1 is bound by Cys273, FE2 by Cys270 and FE3 by Cys305; FE4 has no cysteine ligand. Atom names
+  in the crystal structures differ, so map irons by their cysteine when comparing.
+- The parameters were derived and tested for *E. coli* IspG. They are in principle transferable to other proteins
+  with this three-cysteine coordination environment, but should be validated for the system at hand.
 
 ## RESP pipeline
 

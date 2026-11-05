@@ -1,0 +1,71 @@
+FER charge assembly log
+=================================================================
+  State         : FER
+  Formal charge : -2
+
+[Step 1]  Writing RESP input file
+-----------------------------------------------------------------
+  Written : resp1_FER.in  (ich = -2)
+
+[Step 2]  Running RESP
+-----------------------------------------------------------------
+  Command: resp -O -i resp1_FER.in -o resp1_FER.out -p resp1_FER.pch -t resp1_FER.crg -e fes_reduced.esp -s resp1_FER.esout
+  RESP converged OK
+
+[Step 3]  Verifying RESP charge sum
+-----------------------------------------------------------------
+  RESP sum  : -2.000000  (target -2)
+  Deviation : 0.00e+00
+
+[Step 4]  Assigning MCPB atom types
+-----------------------------------------------------------------
+  Fe atoms (25-28): M1 M2 M3 M4
+  Cys SG (7,15,23): Y1 Y5 Y7
+  Bridging S: atom29=Y6  atom30=Y2  atom31=Y3  atom32=Y4
+
+[Step 5]  Assembling mol2 files (before correction)
+-----------------------------------------------------------------
+  Residue        Charge (raw)
+  ----------------------------
+  FER                -0.435736
+  CX1R               -0.246527
+  CX2R               -0.347809
+  CX3R               -0.367634
+
+[Step 6]  Applying charge correction
+-----------------------------------------------------------------
+  Assembled before correction : -1.397706
+  Formal target               : -2
+  Delta                       : -0.602294
+  Correction atoms            : 14  (Fe×4, bridging-S×4, CB×3, SG×3)
+  Correction per atom         : -0.043021
+  Assembled after correction  : -2.00000000
+
+[Step 7]  Verifying corrected assembled charge
+-----------------------------------------------------------------
+  PASS: assembled charge = -2 (deviation < 1e-9)
+
+[Writing mol2 files]
+-----------------------------------------------------------------
+  File                                    Charge   Atoms
+  --------------------------------------------------------
+  FER_core.mol2                        -0.779904       8
+  CX1R.mol2                            -0.332569      10
+  CX2R.mol2                            -0.433851      10
+  CX3R.mol2                            -0.453676      10
+
+[Step 9]  Fe/S core atom charge summary (atoms 25-32)
+-----------------------------------------------------------------
+  Atom             RESP    Corrected
+  ----------------------------------
+  Fe1          0.481185     0.438164
+  Fe2          0.670491     0.627470
+  Fe3          0.463675     0.420654
+  Fe4          0.224921     0.181900
+  S4          -0.586725    -0.629746
+  S5          -0.543970    -0.586991
+  S6          -0.591094    -0.634115
+  S7          -0.554219    -0.597240
+-----------------------------------------------------------------
+
+Log written to: FER_charge_assembly_lowBS.log
