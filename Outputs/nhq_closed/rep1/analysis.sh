@@ -8,7 +8,7 @@
 #SBATCH --output=%x.%j.out
 #SBATCH --error=%x.%j.err
 #SBATCH --mail-type=ALL
-#SBATCH --mail-user=s.loonen-2@tudelft.nl
+#SBATCH --mail-user=<your_email>
 
 set -euo pipefail
 

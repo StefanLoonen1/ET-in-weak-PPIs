@@ -1,0 +1,9 @@
+# Assembled Fig. S6 (made locally in Inkscape, not part of the repository)
+Analysis/FigureS6/outputs/S6/
+
+# Python bytecode caches
+__pycache__/
+*.py[cod]
+
+# GROMACS backup files
+\#*#

@@ -379,11 +379,13 @@ def load_docking_data(fig1d_src: Path) -> pd.DataFrame:
         "summary_open_HDOCK.csv":   ("HDOCK",  "HDOCK_open",   "open"),
         "summary_closed_HDOCK.csv": ("HDOCK",  "HDOCK_closed", "closed"),
     }
+    # all tables: minimum distance from any FMN heavy atom to the cluster atom FE4 (the paper's filter metric);
+    # (the N5_* tables in Docking/, measured from FMN atom N5 only, are not used here)
     dist_files = {
         "fmn_fe4_mindist_Boltz2.csv":       "Boltz2",
-        "N5_FE4_mindist_Chai1.csv":         "Chai1",
-        "N5_fe4_mindist_ZDOCK_open.csv":    "ZDOCK_open",
-        "N5_fe4_mindist_ZDOCK_closed.csv":  "ZDOCK_closed",
+        "fmn_fe4_mindist_Chai1.csv":        "Chai1",
+        "fmn_fe4_mindist_ZDOCK_open.csv":   "ZDOCK_open",
+        "fmn_fe4_mindist_ZDOCK_closed.csv": "ZDOCK_closed",
         "fmn_fe4_mindist_HDOCK_open.csv":   "HDOCK_open",
         "fmn_fe4_mindist_HDOCK_closed.csv": "HDOCK_closed",
     }

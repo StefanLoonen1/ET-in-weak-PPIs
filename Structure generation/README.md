@@ -2,7 +2,7 @@
 
 Provides the input structures for the IspG–FldA system: crystal structures,
 homology models, and cofolding predictions used in the structural benchmarking
-of Fig. 1A–C.
+of Fig. 1A and 1C–D.
 
 ## Layout
 

@@ -67,12 +67,21 @@ Pathways plugin, driven by the scripts in `pathways_scripts/`:
 | `decay_rates.py` | Parse the plugin's per-cluster `pathways1.out` files and collect the peak decay rate into one row per cluster (writes `decay_rates_v3.csv`, identical in content to `pathways_data.csv`) |
 | `pipeline.txt` | Notes on the order these scripts are run in |
 
+### Cluster connectivity
+
+The Pathways plugin must see the [4Fe-4S] cluster covalently bonded to its cysteine ligands,
+so that pathways can run through the cluster to the acceptor Fe4. Check this in the plugin's
+pruned output: it should contain the full cluster (16 atoms, 30 bonds), not only Fe4. For
+`nhq_open` the connectivity was taken from the production Amber topology. All three
+conditions use the same plugin, donor/acceptor selections and default parameters.
+
 The raw per-cluster input/output of this pipeline (cluster PDB/PSF files,
 `pathways1.out`/`.hb`/`.cb` files for every replicate and condition, ~1.5 GB)
 is not included in this repository; only the aggregated `pathways_data.csv`
 and the top-20 representative cluster structures per replicate
 (`<condition>/<rep>/rmsd_middle_top20_reps_dry/`) needed to reproduce the
-figures are kept. The full raw pipeline output is archived at 4TU.
+figures are kept. The full raw pipeline output is archived at 4TU.ResearchData
+(DOI [10.4121/972d06c3-9cde-4e82-bd8e-e15624fc3e09](https://doi.org/10.4121/972d06c3-9cde-4e82-bd8e-e15624fc3e09)).
 
 ## Generating outputs
 

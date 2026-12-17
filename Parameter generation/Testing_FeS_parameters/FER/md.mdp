@@ -1,7 +1,7 @@
 title                   = OPLS Lysozyme NPT equilibration
 ; Run parameters
 integrator              = md        ; leap-frog integrator
-nsteps                  = 50000000    ; 2 * 500000000 = 10000 ps (100 ns)
+nsteps                  = 50000000    ; 50000000 x 0.002 ps = 100000 ps (100 ns)
 dt                      = 0.002     ; 2 fs
 ; Output control
 nstxout                 = 0         ; suppress bulky .trr file by specifying

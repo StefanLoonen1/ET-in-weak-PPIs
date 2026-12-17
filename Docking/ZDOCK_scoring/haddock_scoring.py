@@ -343,7 +343,7 @@ def main() -> int:
         ),
     )
 
-    # New: let the user specify which interfaces matter
+    # let the user specify which interfaces matter
     ap.add_argument(
         "--ispg-chains", default="A,B",
         help="Comma-separated chain IDs for IspG (e.g., 'A,B').",

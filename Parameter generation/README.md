@@ -100,7 +100,8 @@ bash run_fes_parameter_pipeline.sh          # Linux
 ```
 
 Results (bond lengths, RMSD, internal distance RMSD) are written to
-`fes_parameter_analysis/`. These feed into `Analysis/Figure2/Figure2.ipynb`.
+`fes_parameter_analysis/`. The `.xvg` time series plotted in Fig. 2C–E are in
+`Outputs/FEO_parameter_test/` and `Outputs/FER_parameter_test/` (read by `Analysis/Figure2/Figure2.ipynb`).
 
 See `Testing_FeS_parameters/README_FES_PARAMETER_PIPELINE.md` for full details.
 
@@ -109,3 +110,9 @@ See `Testing_FeS_parameters/README_FES_PARAMETER_PIPELINE.md` for full details.
 All `.lib` and `.frcmod` files used in production are collected in `tleap_files/`.
 The condition-specific copies in `Initialization/<condition>/` were derived from
 these files.
+
+## Raw data
+
+The raw Gaussian output and MCPB.py working directories of the [4Fe–4S] parameterization,
+and the trajectories of the validation MD runs, are archived at 4TU.ResearchData
+(DOI [10.4121/972d06c3-9cde-4e82-bd8e-e15624fc3e09](https://doi.org/10.4121/972d06c3-9cde-4e82-bd8e-e15624fc3e09)).

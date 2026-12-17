@@ -1,4 +1,4 @@
-# This file was created Mon Apr 20 13:18:51 2026
+# This file was created Tue May 19 15:22:51 2026
 # Created by:
 #       :-) GROMACS - gmx mindist, 2024.3-EasyBuild_4.9.4_PLUMED_2.9.2 (-:
 # 
@@ -6,7 +6,7 @@
 # Data prefix:  /sw/arch/RHEL9/EB_production/2024/software/GROMACS/2024.3-foss-2024a-CUDA-12.6.0-PLUMED-2.9.2
 # Working dir:  /gpfs/work2/0/prjs1882/paper_WP0/rerun/nhq_open/rep3
 # Command line:
-#   gmx_mpi mindist -f md_whole_nojump.xtc -s npt.tpr -n index.ndx -od data/mindis_nhq_open_rep3.xvg
+#   gmx_mpi mindist -f md_whole_nojump.xtc -s md.tpr -n index.ndx -od data/mindis_nhq_open_rep3.xvg
 # gmx mindist is part of G R O M A C S:
 #
 # Great Red Oystrich Makes All Chemists Sane

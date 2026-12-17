@@ -3,19 +3,19 @@
 Generates and filters IspG–FldA complex models to obtain electron-transfer
 competent starting structures for MD simulation.
 
-## Outputs (Fig. 1D–F)
+## Outputs (Fig. 1B, 1E–G)
 
 | Output | Description |
 |--------|-------------|
-| Fig. 1D | Docking ensemble showing FldA can associate at multiple IspG surface regions |
-| Fig. 1E | Three-step filtering funnel (conformation → ET distance → HADDOCK score) |
-| Fig. 1F | Selected starting models: ZDOCK open, HDOCK closed |
+| Fig. 1B | HADDOCK3 interface scores of all poses, coloured by the FMN–FE4 distance (filter steps ii–iii; `Analysis/Figure1`) |
+| Fig. 1E | Docking ensemble showing FldA can associate at multiple IspG surface regions |
+| Fig. 1F–G | Selected starting models: ZDOCK open, HDOCK closed |
 
 ## Filtering procedure
 
 1. **Conformation filter** — retain only models that preserve the predefined
    open/closed IspG conformation (excludes cofolded models).
-2. **ET distance filter** — require FMN–[4Fe–4S] minimum heavy-atom distance ≤ 20 Å
+2. **ET distance filter** — require the minimum distance between any FMN heavy atom and the cluster atom FE4 < 20 Å
    (electron transfer competence criterion).
 3. **HADDOCK3 scoring** — rank remaining models; top-scoring pose per state
    used as MD starting structure.
@@ -24,11 +24,15 @@ competent starting structures for MD simulation.
 
 | Script | Purpose |
 |--------|---------|
-| `filter_models.py` | Measure FMN–[4Fe–4S] min distance for all docked models; write filtered CSV (Fig. 1E step 2) |
+| `filter_models.py` | Measure FMN–[4Fe–4S] min distance for all docked models; write filtered CSV (filter step 2) |
 | `get_principal_axes.py` | Compute principal axes of a structure for orientation comparison |
-| `plot_csv.py` | Scatter plot of model distances; colour by threshold (Fig. 1E visualisation) |
+| `plot_csv.py` | Scatter plot of model distances; colour by threshold (quick-look plot) |
 
 ## Data files
+
+Docking poses used for Fig. S6 and the distance tables: `ZDOCK_models/{open,closed}/complex.N.pdb` (top 10 per
+state), `HDOCK_models/{open,closed}/model_N.pdb` (top 100 per state), `cofolding/Chai1/pdbs_ABC_pdb/pred.rank_N.pdb`
+and `cofolding/Boltz2/predictions/`.
 
 All `fmn_fe4_mindist_*` tables give the minimum distance between any FMN heavy atom and the cluster atom FE4, the
 inter-cofactor distance used in the paper's 20 Å filter.
@@ -71,9 +75,8 @@ cofolding/
 Only the predicted structures, scoring scripts, and final HADDOCK3 score
 tables are kept here. The much larger intermediate data behind them (full
 HADDOCK3 run directories, PAE/PDE confidence matrices, and the raw
-ZDOCK/HDOCK rigid-body docking pose ensembles) is not included in this
-repository due to size (~1.7 GB) and is archived at 4TU (see the root
-`README.md` / manuscript Code and data availability).
+docking pose ensembles, ~1.7 GB) are archived at 4TU.ResearchData
+(DOI [10.4121/972d06c3-9cde-4e82-bd8e-e15624fc3e09](https://doi.org/10.4121/972d06c3-9cde-4e82-bd8e-e15624fc3e09); see the root `README.md`).
 
 ## Usage
 
@@ -92,9 +95,9 @@ python get_principal_axes.py model_1.pdb --out axes_model_1.csv
 
 ## Notes
 
-- HDOCK and ZDOCK docking were performed online. The raw pose ensembles
-  (100 HDOCK / 10 ZDOCK poses per conformation) are not included in this
-  repository due to size — see 4TU archive.
+- HDOCK and ZDOCK docking were performed online. The poses used here (top 100 HDOCK /
+  top 10 ZDOCK per conformation) are in `HDOCK_models/` and `ZDOCK_models/`; the HADDOCK3
+  scoring runs behind them are archived at 4TU.ResearchData.
 - Cofolding methods (Boltz-2, Chai-1, AF3) are included for comparison but were
   excluded after the conformation filter; their predicted complexes are kept
   in `cofolding/` (see above).

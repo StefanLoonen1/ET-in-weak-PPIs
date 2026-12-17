@@ -8,7 +8,7 @@
 #SBATCH --output=%x.%j.out
 #SBATCH --error=%x.%j.err
 #SBATCH --mail-type=ALL
-#SBATCH --mail-user=s.loonen-2@tudelft.nl
+#SBATCH --mail-user=<your_email>
 
 # Measures interface contacts for nhq_closed (all 3 replicates) on the FULL
 # (non-strided) trajectory md_whole_nojump_100_restart.xtc.

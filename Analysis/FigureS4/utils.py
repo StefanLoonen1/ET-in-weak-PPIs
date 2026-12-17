@@ -888,7 +888,7 @@ def build_contacts_csv(
     Skips if the file already exists.
     """
     if contacts_csv.exists():
-        print(f"Using existing contacts CSV: {contacts_csv}")
+        print(f"Using existing contacts CSV: {Path(contacts_csv).name}")
         return
     frames: Dict[str, pd.DataFrame] = {}
     for cs in conditions:

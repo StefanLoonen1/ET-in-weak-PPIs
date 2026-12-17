@@ -6,7 +6,7 @@
 #SBATCH --gpus-per-task=1
 #SBATCH --partition=gpu_a100
 #SBATCH --mem-per-cpu=4GB
-#SBATCH --output=/home/sloonen/Output/Boltz2_Ecoli
+#SBATCH --output=Boltz2_Ecoli.%j.out
 
 module load 2025 Miniconda3/25.5.1-1
 

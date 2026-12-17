@@ -8,7 +8,7 @@
 #SBATCH --output=%x.%j.out
 #SBATCH --error=%x.%j.err
 #SBATCH --mail-type=ALL
-#SBATCH --mail-user=s.loonen-2@tudelft.nl
+#SBATCH --mail-user=<your_email>
 
 set -euo pipefail
 
@@ -108,7 +108,7 @@ fi
 module purge
 module load 2024 Miniconda3/24.7.1-0
 source "$(conda info --base)/etc/profile.d/conda.sh"
-conda activate /home/nsostaric/.conda/envs/mdanalysis_env
+conda activate mdanalysis_env   # adjust to your own MDAnalysis environment
 
 # ── 6. FeS cluster RMSD vs. crystal structure (2Y0F, chain A) ───────────────
 # Cross-topology superposition (Kabsch) handled by Python helper.

@@ -46,6 +46,6 @@ The net charge of the cluster with its three cysteines is −2 in both sets.
 
 ## Use
 
-Replace `FER_core.mol2` and `C1R/C2R/C3R.lib` in the tleap input (`../../tleap_files/MOL_tleap.in`) and rebuild the
+Replace `FER_core.mol2` and `C1R/C2R/C3R.lib` in the tleap input of the +1 system (`Initialization/nsq_open/MOL_tleap.in`) and rebuild the
 topology. Coordinates do not change, so existing trajectories can be rescored with the new topology
 (`gmx mdrun -rerun`).
